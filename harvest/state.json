@@ -1,26 +1,27 @@
 {
   "schema_version": 1,
-  "generation": 33,
-  "updated_at_utc": "2026-11-30T00:51:47.986Z",
+  "generation": 35,
+  "updated_at_utc": "2026-11-30T01:04:00.971Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
-      "content_commit_sha": "95597ca2f796f584daac4350188eb2567c5f27d3",
-      "recorded_at_utc": "2026-11-23T01:00:09.373Z"
+      "content_commit_sha": "5fbe3353389c17a1a856ccab48e3a7959ee5c450",
+      "recorded_at_utc": "2026-11-30T01:04:00.971Z"
     },
     "publication": {
-      "content_commit_sha": "95597ca2f796f584daac4350188eb2567c5f27d3",
-      "pages_run_id": "45091890374",
-      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/45091890374",
+      "content_commit_sha": "5fbe3353389c17a1a856ccab48e3a7959ee5c450",
+      "pages_run_id": "46332487101",
+      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/46332487101",
       "live_urls": [
         "https://weiwan-gmail.github.io/software-info/catalog/01-platform-tools/README.html",
         "https://weiwan-gmail.github.io/software-info/catalog/09-network/README.html",
+        "https://weiwan-gmail.github.io/software-info/catalog/03-electronics-radio/README.html",
         "https://weiwan-gmail.github.io/software-info/mobile-utility-tools.html",
-        "https://weiwan-gmail.github.io/software-info/ui-settings-binding-stacks.html",
+        "https://weiwan-gmail.github.io/software-info/oshw-and-print.html",
         "https://weiwan-gmail.github.io/software-info/tools-by-platform.html"
       ],
-      "verified_at_utc": "2026-11-23T01:00:09.373Z",
-      "scope": "2026-11-23 weekly harvest catalog entries (A2UI, Yobiru, Dock, L×Box); not a conversation_catchup scan",
+      "verified_at_utc": "2026-11-30T01:04:00.971Z",
+      "scope": "2026-11-30 weekly harvest catalog entries (WebRTC Network Limiter, QuadRF, Voiden); not a conversation_catchup scan",
       "note": "Points at a verified content SHA, not at a later harvest/state-only commit."
     }
   },

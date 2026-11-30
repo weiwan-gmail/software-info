@@ -45,7 +45,7 @@ describe('committed ledger', () => {
     assert.equal(state.streams.eight_family_rotation.processed_through_utc, null)
     assert.equal(state.streams.eight_family_rotation.pointer_basis, 'ledger_era_family_pass')
     assert.equal(state.streams.eight_family_rotation.last_completed_date, '2026-11-30')
-    assert.equal(state.clocks.publication.content_commit_sha, '95597ca2f796f584daac4350188eb2567c5f27d3')
+    assert.equal(state.clocks.publication.content_commit_sha, '5fbe3353389c17a1a856ccab48e3a7959ee5c450')
     assert.match(state.clocks.publication.scope, /not a conversation_catchup/)
     assert.equal(state.queue.filter((q) => q.status === 'published').length, 51)
     assert.equal(state.queue.filter((q) => q.status === 'skipped').length, 21)
