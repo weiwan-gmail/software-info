@@ -120,3 +120,15 @@ Printables / Thingiverse / MakerWorld are model sites, not repos. When collectin
 - Source: unsynced local harvest draft 2026-10-26; README rechecked 2026-11-22
 - Date: 2026-10-26 (verified 2026-11-22)
 - Learnable slice: matchbox-scale local KVM. Product row: [09-network](/catalog/09-network/README) §9.2. Distinct from GL.iNet Comet / glkvm. 241 star (2026-11-22)
+
+### 2026-11-30 · source 6 (Crowd Supply / OSHWA / list diffs)
+
+- Name: QuadRF (Scale RF)
+- Platform: OSHW / 4×4 MIMO SDR kit (Raspberry Pi 5 host + Lattice ECP5; official 4.9–6.0 GHz C-band)
+- Site or repo: https://github.com/ScaleRF/QuadRF · https://www.crowdsupply.com/scale-rf/quadrf · https://moonrf.com/docs/
+- Paid: hybrid. Software stack GPLv2/GPLv3; antenna/mechanical files CC BY-SA 4.0; production RF-core, official factory DSP bitstreams, and production RF-board layouts remain proprietary. Crowd Supply pre-order; price not recorded
+- Source: family 6 pass (Crowd Supply campaign + official repo). awesome-electronics had no new tool entries after 2026-10-05. Crowd Supply homepage was not exhaustively paginated (HTTP 403)
+- Date: 2026-11-30
+- Learnable slice: a tile-scale MIMO / spatial SDR platform you can talk to with GNU Radio or SoapySDR, while keeping the closed RF-core boundary explicit. Official 30 fps / 1 W figures are vendor claims, not measurements made for this catalog. Distinct from HackRF and from cataloged USBKVM (a local cable KVM, not an SDR)
+
+Skipped after official-URL checks (below star bar): USBridge-KVM 2.0 (IP-KVM firmware; distinct from carrotIndustries/usbkvm, 37 star); ZuluSCSI Blaster Ultra Lite OSHW (0 star). ANAVI TPM 2.0 and several awesome-3d-printing CAD additions were not taken as catalog rows this week.

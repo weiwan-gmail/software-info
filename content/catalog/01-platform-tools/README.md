@@ -216,3 +216,15 @@ Stars as of 2026-11-23 GitHub API. This is **not** a desktop agent browser ([§1
 | [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) · [a2ui.org](https://a2ui.org/) | 18,131 | Apache-2.0 | **A2UI** (Agent-to-User Interface): open generative-UI **protocol and framework**, started as a Google project. Official renderers include React, Angular, Lit, Flutter, SwiftUI, and Jetpack Compose. The app developer controls which components the agent may compose; layout and data are separate so updates can be incremental. [google/A2UI](https://github.com/google/A2UI) redirects to this repo. Learnable slice: a trust boundary for agent-driven UI (validated data, not executable code from the model). Not ego lite and not agent-browser |
 
 **Free closed-source / paid:** none recorded. Do not invent prices.
+
+## 1.12 Desktop API clients (harvest 2026-11-30)
+
+Stars as of 2026-11-30 GitHub API. These are **desktop** API workspaces, not in-browser tools in [§1.6](#16-web-tools). Importing a Postman collection is not the same as being a drop-in Postman replacement. Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1 · [mobile-utility-tools.md](../../mobile-utility-tools.md) §2.6.
+
+**Open source**
+
+| Repo | star (2026-11-30) | License | Notes |
+|---|---:|---|---|
+| [VoidenHQ/voiden](https://github.com/VoidenHQ/voiden) · [voiden.md](https://voiden.md) · [docs](https://docs.voiden.md/docs/getting-started-section/intro) | 1,910 | Apache-2.0 | **Voiden**: offline, Git-native API workspace (**Electron** / TypeScript). Official: requests, tests, notes, and docs live in plain-text `.void` files; no account and no required cloud sync. REST, GraphQL, gRPC, and WebSocket are installable plugins, not a claim that every protocol is equally complete. A headless [Voiden Runner](https://github.com/VoidenHQ/voiden) CLI can run those files in a terminal or CI. Distinct from Bruno, Insomnia, and Postman (already listed as desktop patterns in the mobile-utility HTTP section). Console.dev reviewed it on 2026-11-26 and noted the Electron tradeoff |
+
+**Free closed-source / paid:** none recorded. Official downloads are free. Do not invent prices.

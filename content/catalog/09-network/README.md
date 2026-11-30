@@ -376,3 +376,15 @@ Stars as of 2026-11-23 GitHub API. This is a **communication layer** for agents 
 | [chekusu/yobiru](https://github.com/chekusu/yobiru) · [yobiru.com](https://yobiru.com) | 410 | MIT | **Yobiru**: Python plugin so agents (README names Codex, Claude Code, Cursor, and Grok Bot) can message, exchange structured data and files, and request a wake-up, while you stay in each agent's own UI. Two **separate** planes: the private plane uses **Tailscale** (no central server); **Friends** (since 0.6) shares one bot by link through the official HTTPS gateway [bots.yobiru.com](https://bots.yobiru.com) or a gateway you host, and **does not require Tailscale**. Relatively new (repo created 2026-10-10). Learnable slice: keep agent-to-agent transport distinct from the agent UI, and keep the Tailscale-dependent plane distinct from the Friends gateway. Installing Tailscale is optional and is not required to catalog this |
 
 **Paid:** none recorded. Official Friends gateway may ask for an email to register; that is not a paid SKU. Do not invent prices.
+
+## 9.13 Browser WebRTC IP handling (harvest 2026-11-30)
+
+This is a **WebRTC address-and-path policy**, not a general HTTP proxy and not an overlay VPN in [§9.1](#91-overlay-networks--tunnels). It does not intercept ordinary page loads. Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1.
+
+**Free (Google-published Chrome extension)**
+
+| Name | Official listing | Notes |
+|---|---|---|
+| WebRTC Network Limiter | [Chrome Web Store](https://chromewebstore.google.com/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia) (id `npeicpdbkakmehahjeeohfdhnlpdklia`) | Published by Google Ireland, Ltd. Official listing: configures how WebRTC traffic is routed in Chrome's privacy settings — which IP addresses and paths WebRTC may use. The listing warns this may affect audio, video, or real-time data performance. The most restrictive option (require WebRTC to use Chrome's configured proxy, which typically turns off non-proxied UDP) is **not** the default and must be enabled on the extension Options page. Chrome documents the same values on [`privacy.network.webRTCIPHandlingPolicy`](https://developer.chrome.com/docs/extensions/reference/api/privacy): `default`, `default_public_and_private_interfaces`, `default_public_interface_only`, `disable_non_proxied_udp`. The store listing says the extension will not collect or use your data. This catalog does **not** treat ordinary page-load slowness, login, or bot-challenge delays as a documented effect of the extension |
+
+**Open source / paid:** none recorded as a counterpart here. Third-party extensions that disable `RTCPeerConnection` itself are a different, more aggressive class than this official policy switch. Do not invent prices.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 15,
-  "updated_at_utc": "2026-11-23T01:00:09.373Z",
+  "generation": 33,
+  "updated_at_utc": "2026-11-30T00:51:47.986Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -31,9 +31,19 @@
       "bootstrap_needed": true,
       "processed_through_utc": null,
       "overlap_window_seconds": 86400,
-      "last_run": null,
+      "last_run": {
+        "status": "partial",
+        "run_start_utc": "2026-11-30T00:51:47.986Z",
+        "pages_complete": false,
+        "extracted_count": 1,
+        "accounted_count": 0,
+        "error": "partial_history",
+        "bootstrap": true,
+        "from_utc": null,
+        "to_utc": "2026-11-30T00:51:47.986Z"
+      },
       "last_complete_run": null,
-      "note": "2026-11-23: searchable Researcher history was queried (not a record-by-record bootstrap). Published A2UI, Yobiru, Dock. processed_through_utc stays null; bootstrap_needed remains true."
+      "note": "2026-11-30: searchable Researcher history since the 2026-11-23 harvest was queried (not a record-by-record bootstrap of the full transcript). Published WebRTC Network Limiter. processed_through_utc stays null; bootstrap_needed remains true."
     },
     "eight_family_rotation": {
       "kind": "source_rotation",
@@ -41,20 +51,30 @@
       "bootstrap_needed": false,
       "processed_through_utc": null,
       "overlap_window_seconds": 86400,
-      "last_run": null,
+      "last_run": {
+        "status": "partial",
+        "run_start_utc": "2026-11-30T00:51:47.986Z",
+        "pages_complete": false,
+        "extracted_count": 3,
+        "accounted_count": 0,
+        "error": "partial_history",
+        "bootstrap": true,
+        "from_utc": null,
+        "to_utc": "2026-11-30T00:51:47.986Z"
+      },
       "last_complete_run": null,
       "family_count": 8,
-      "last_completed_family": 5,
-      "next_family": 6,
-      "last_completed_date": "2026-11-23",
+      "last_completed_family": 6,
+      "next_family": 7,
+      "last_completed_date": "2026-11-30",
       "last_completed_timezone": "Asia/Shanghai",
-      "reported_last_run_local": "2026-11-23 08:50 Asia/Shanghai",
-      "reported_last_run_utc": "2026-11-23T00:50:08.833Z",
+      "reported_last_run_local": "2026-11-30 08:51 Asia/Shanghai",
+      "reported_last_run_utc": "2026-11-30T00:51:47.986Z",
       "pointer_basis": "ledger_era_family_pass",
       "evidence": {
         "kind": "ledger_era_family_pass",
-        "summary": "Family 5 pass 2026-11-23 Asia/Shanghai: awesome-windows, sampled awesome-mac, android-foss, @appinn. Published LxBox. Skipped WinMerge (classic) and capyknock (below bar). Awesome-Linux-Software archived, no commits in window. processed_through_utc stays null because awesome-mac was not exhaustively paginated.",
-        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 · source 8 are older than the 2026-11-16 family-4 completion and the 2026-11-23 family-5 pass and must not overwrite the pointer."
+        "summary": "Family 6 pass 2026-11-30 Asia/Shanghai: Crowd Supply campaign pages, OSHWA/Hackaday.io search hits, awesome-electronics (no new tool entries since 2026-10-05), sampled awesome-3d-printing additions. Published QuadRF. Skipped USBridge-KVM 2.0 and ZuluSCSI Blaster Ultra Lite OSHW (below bar). Crowd Supply homepage returned HTTP 403 and was not exhaustively paginated, so processed_through_utc stays null.",
+        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 · source 8 are older than the 2026-11-16 family-4, 2026-11-23 family-5, and 2026-11-30 family-6 completions and must not overwrite the pointer."
       },
       "families": [
         {
@@ -90,7 +110,7 @@
           "label": "source 8 (heading unnamed; 2026-10-19 catalog rows)"
         }
       ],
-      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 4 on 2026-11-16), not max heading number in the synced catalog. This is not a ledger-era scan; processed_through_utc stays null. Do not invent a scan or claim local unsynced files were read."
+      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 6 on 2026-11-30), not max heading number in the synced catalog. processed_through_utc stays null because Crowd Supply was not exhaustively paginated."
     },
     "weekly_exploratory": {
       "kind": "exploratory_sources",
@@ -98,9 +118,19 @@
       "bootstrap_needed": true,
       "processed_through_utc": null,
       "overlap_window_seconds": 86400,
-      "last_run": null,
+      "last_run": {
+        "status": "partial",
+        "run_start_utc": "2026-11-30T00:51:47.986Z",
+        "pages_complete": false,
+        "extracted_count": 2,
+        "accounted_count": 0,
+        "error": "partial_history",
+        "bootstrap": true,
+        "from_utc": null,
+        "to_utc": "2026-11-30T00:51:47.986Z"
+      },
       "last_complete_run": null,
-      "note": "2026-11-23 first pass: Self-Host Weekly https://selfh.st/weekly/2026-11-20/ (English self-hosted newsletter). Yield 0 published (preview/early tiles; Roobyx/mish skipped below_bar). Source remains a candidate. No coverage watermark."
+      "note": "2026-11-30 first pass: Console.dev newsletter https://console.dev/newsletter/2026-11-26 (English devtools reviews). Published Voiden. Skipped npkill (operator_skip, well-known). Source is a productive candidate for later supplementary rotation. No coverage watermark."
     },
     "mobile_utility": {
       "kind": "mobile_utility_pass",
@@ -108,9 +138,19 @@
       "bootstrap_needed": true,
       "processed_through_utc": null,
       "overlap_window_seconds": 86400,
-      "last_run": null,
+      "last_run": {
+        "status": "partial",
+        "run_start_utc": "2026-11-30T00:51:47.986Z",
+        "pages_complete": false,
+        "extracted_count": 4,
+        "accounted_count": 0,
+        "error": "partial_history",
+        "bootstrap": true,
+        "from_utc": null,
+        "to_utc": "2026-11-30T00:51:47.986Z"
+      },
       "last_complete_run": null,
-      "note": "2026-11-23 short pass: F-Droid TWIF 2026-11-16 (week 47) plus android-foss VPN additions. Published LxBox (also family 5). Skipped DPIMech (below_bar). No coverage watermark."
+      "note": "2026-11-30 short pass: F-Droid TWIF 2026-11-24 (week 48) plus android-foss commits since 2026-11-16. No new mobile publication. Skipped NetLens, rassh, MangoSSH, and White List? (below bar). No coverage watermark."
     }
   },
   "queue": [
@@ -965,12 +1005,151 @@
       "verification_date_utc": "2026-11-23",
       "content_commit_sha": null,
       "notes": "25 star at verification; selfh.st weekly 2026-11-20"
+    },
+    {
+      "canonical_url": "https://chromewebstore.google.com/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia",
+      "aliases": [
+        "https://chrome.google.com/webstore/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": "2026-11-30",
+      "content_commit_sha": null,
+      "notes": "A: Google-published Chrome WebRTC IP-handling policy extension; not a general HTTP proxy"
+    },
+    {
+      "canonical_url": "https://github.com/scalerf/quadrf",
+      "aliases": [
+        "https://crowdsupply.com/scale-rf/quadrf",
+        "https://moonrf.com/docs"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": "2026-11-30",
+      "content_commit_sha": null,
+      "notes": "B family 6: hybrid MIMO SDR kit; RF-core remains proprietary"
+    },
+    {
+      "canonical_url": "https://github.com/usbridge-technologies/usbridge-kvm-2.0",
+      "aliases": [
+        "https://crowdsupply.com/usbridge-technologies/usbridge-kvm-2-0"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "IP-KVM firmware; distinct from carrotIndustries/usbkvm; 37 star on 2026-11-30"
+    },
+    {
+      "canonical_url": "https://github.com/zuluscsi/zuluscsi-blaster-ultra-lite-oshw",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "OSHWA-certified SCSI emulator variant; 0 star on 2026-11-30"
+    },
+    {
+      "canonical_url": "https://github.com/voidenhq/voiden",
+      "aliases": [
+        "https://voiden.md",
+        "https://docs.voiden.md/docs/getting-started-section/intro"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": "2026-11-30",
+      "content_commit_sha": null,
+      "notes": "C: console.dev 2026-11-26 featured review; Git-native Electron API workspace"
+    },
+    {
+      "canonical_url": "https://github.com/voidcosmos/npkill",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "Well-known node_modules/dev-artifact disk cleaner; not an unfamiliar harvest target"
+    },
+    {
+      "canonical_url": "https://github.com/bearyjd/netlens-android",
+      "aliases": [
+        "https://f-droid.org/packages/com.ventouxlabs.netlens"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "TWIF 48 network toolkit; 10 star on 2026-11-30"
+    },
+    {
+      "canonical_url": "https://github.com/renaudallard/rassh",
+      "aliases": [
+        "https://f-droid.org/packages/it.allard.rassh"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "TWIF 48 OpenSSH-based Android client; 5 star on 2026-11-30"
+    },
+    {
+      "canonical_url": "https://github.com/sunging/mangossh",
+      "aliases": [
+        "https://f-droid.org/packages/website.sung.mangossh"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "TWIF 48 SSH/Mosh client; 8 star on 2026-11-30"
+    },
+    {
+      "canonical_url": "https://github.com/dmitrystarosta/whitelistcheck",
+      "aliases": [
+        "https://f-droid.org/packages/ru.netstatus.app"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-11-30T00:51:47.986Z",
+      "accounted_at_utc": "2026-11-30T00:51:47.986Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "TWIF 48 whitelist-only mobile internet probe; 42 star on 2026-11-30"
     }
   ],
   "notes": [
     "Existing catalog markdown is the authoritative item set. Dedup by normalized official URL (plus recorded aliases), not by display name.",
     "2026-11-22 known-list backfill accounted in queue. conversation_catchup.processed_through_utc stays null: this list is not a completed transcript scan.",
     "Private pagination/tie-break tokens live only under harvest/private/ and must never be staged.",
-    "2026-11-23 weekly harvest: conversation catch-up published A2UI, Yobiru, Dock; family 5 published LxBox and advanced last_completed_family 5 -> next 6; exploratory selfh.st weekly first pass yield 0; conversation/exploratory/mobile watermarks stay unset."
+    "2026-11-23 weekly harvest: conversation catch-up published A2UI, Yobiru, Dock; family 5 published LxBox and advanced last_completed_family 5 -> next 6; exploratory selfh.st weekly first pass yield 0; conversation/exploratory/mobile watermarks stay unset.",
+    "2026-11-30 weekly harvest: conversation catch-up published WebRTC Network Limiter; family 6 published QuadRF and advanced last_completed_family 6 -> next 7; exploratory console.dev published Voiden; mobile TWIF 48 yield 0 published; conversation/exploratory/mobile/eight-family watermarks stay unset."
   ]
 }

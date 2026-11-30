@@ -26,6 +26,8 @@ Board-drop directories (not repos): Crowd Supply, OSHWA, Hackaday.io.
 
 Harvest 2026-10-19 (source 6, dated 2026-10-05): **PSU-EXT** — ESP32-S3 between bench PSU and load; hardware CERN-OHL-S-2.0, firmware/software Apache-2.0; not yet for sale, price unpublished. **Sword of Secrets** — CH32V003 RISC-V hardware-CTF keychain; MIT; board sold, price not recorded. Detail: [oshw-and-print.md](../../oshw-and-print.md) §4.
 
+Harvest 2026-11-30 (source 6): **QuadRF** (Scale RF) — modular 4×4 MIMO SDR tile with an integrated Raspberry Pi 5 and a user-programmable Lattice ECP5. Official frequency range is 4.9–6.0 GHz (C-band). Official model is **hybrid**: the software stack is GPLv2/GPLv3; antenna and mechanical files are CC BY-SA 4.0; the production RF-core, official factory DSP bitstreams, and production RF-board layouts remain proprietary (source-available RF schematics are offered for debugging and education). This is **not** a fully open radio. Official frame-rate and transmit-power figures are vendor claims, not independent measurements. Crowd Supply pre-order is open; price not recorded. [ScaleRF/QuadRF](https://github.com/ScaleRF/QuadRF) 514 star (2026-11-30) · [Crowd Supply](https://www.crowdsupply.com/scale-rf/quadrf) · [docs](https://moonrf.com/docs/). Detail: [oshw-and-print.md](../../oshw-and-print.md) §4.
+
 **Paid (hardware you buy; firmware may be open source)**
 
 | Name | Site | Form |

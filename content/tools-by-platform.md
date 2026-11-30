@@ -652,6 +652,49 @@ Skipped after official-URL checks: WinMerge (well-known classic, not an unfamili
 
 Exploratory source (does not replace family 5): first bounded pass on [Self-Host Weekly](https://selfh.st/weekly/2026-11-20/) (2026-11-20 issue). New-software tiles were mostly early/preview projects; none met the catalog bar this week (example: Roobyx/mish, 25 star). The source stays a candidate for later rotation, with no invented coverage watermark.
 
+### 2026-11-30 · conversation catch-up
+
+Accessible Researcher chat since the 2026-11-23 harvest was searched (user-facing messages in that interval, plus a keyword pass over earlier backlog names already in the catalog). This is **not** a complete record-by-record bootstrap of the full transcript, so the conversation catch-up watermark stays null. Official docs rechecked 2026-11-30. Frozen domain 11 not expanded. Do not install these programs from this harvest.
+
+- Name: WebRTC Network Limiter
+- Platform: Chrome / Chromium extension
+- Site or repo: https://chromewebstore.google.com/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia
+- Paid: free Google-published extension (no price). The store listing says it will not collect or use your data
+- Source: conversation catch-up (explicit discussion of the extension after the 2026-11-23 harvest)
+- Date: 2026-11-30
+- Learnable slice: official control of Chrome's WebRTC IP-handling policy, not a general site-speed or login fix, and not a disable-WebRTC-API switch. Product row: [09-network](/catalog/09-network/README) §9.13
+
+### 2026-11-30 · source 6 (Crowd Supply / OSHWA / list diffs)
+
+Family **6** ledger-era pass. Crowd Supply campaign pages, recent OSHWA / Hackaday.io search hits, [kitspace/awesome-electronics](https://github.com/kitspace/awesome-electronics) commits since 2026-10-05, and [ad-si/awesome-3d-printing](https://github.com/ad-si/awesome-3d-printing) additions were reviewed. The Crowd Supply homepage itself returned HTTP 403, so this weekly family pass does **not** set the eight-family processed-through watermark. Official URLs rechecked 2026-11-30.
+
+- Name: QuadRF (Scale RF)
+- Platform: OSHW / 4×4 MIMO SDR kit (Raspberry Pi 5 + Lattice ECP5)
+- Site or repo: https://github.com/ScaleRF/QuadRF · https://www.crowdsupply.com/scale-rf/quadrf · https://moonrf.com/docs/
+- Paid: hybrid open model (software GPLv2/GPLv3; antenna/mechanical CC BY-SA 4.0; production RF-core and official factory DSP bitstreams proprietary). Crowd Supply pre-order; price not recorded
+- Source: family 6 Crowd Supply / official repo (514 star, 2026-11-30)
+- Date: 2026-11-30
+- Learnable slice: tile-scale MIMO / spatial SDR with GNU Radio and SoapySDR, with the closed RF-core boundary stated plainly. Vendor 30 fps / 1 W figures are official claims, not independent measurements
+
+Skipped after official-URL checks: USBridge-KVM 2.0 (below star bar; an IP-KVM firmware stack, distinct from already-cataloged USBKVM); ZuluSCSI Blaster Ultra Lite OSHW (0 star). awesome-electronics had no new tool entries in the window.
+
+### 2026-11-30 · exploratory source + mobile sweep
+
+Exploratory source (does not replace family 6): first bounded pass on [Console.dev newsletter (2026-11-26)](https://console.dev/newsletter/2026-11-26). One catalog row this week; the source is a productive candidate for later supplementary rotation, with no coverage watermark.
+
+- Name: Voiden
+- Platform: Windows / macOS / Linux (desktop; official Electron app)
+- Site or repo: https://github.com/VoidenHQ/voiden · https://voiden.md · https://docs.voiden.md/docs/getting-started-section/intro
+- Paid: free open source (Apache-2.0)
+- Source: https://console.dev/newsletter/2026-11-26 — featured review (1,910 star, 2026-11-30)
+- Date: 2026-11-30
+- Learnable slice: Git-native plain-text `.void` API workspace (offline, no account). Distinct from Bruno, Insomnia, and Postman. Importing those collections is not drop-in compatibility. Console.dev noted the Electron tradeoff
+
+Skipped from the same newsletter: npkill (well-known node_modules / dev-artifact disk cleaner; not an unfamiliar harvest target). Beta tiles (Ladybird, GPUI, and similar) were not taken as new catalog rows.
+
+Short mobile-utility pass: [F-Droid TWIF week 48 (2026-11-24)](https://f-droid.org/2026/11/24/twif.html) plus [offa/android-foss](https://github.com/offa/android-foss) commits since 2026-11-16. Newly added network/SSH utilities (NetLens, rassh, MangoSSH, White List?) were below this catalog's star bar and were not published. No new mobile row this week; L×Box appears only as a TWIF update of an existing entry. No mobile coverage watermark.
+
+
 ---
 
 ## 9. Other classes (seeds)

@@ -119,6 +119,7 @@ Catalog draft for continuous harvest of phone utility apps in the network / hard
 | Insomnia | Desktop | Apache-2.0 | https://github.com/Kong/insomnia | REST/GraphQL/WS/gRPC client architecture |
 | Reqable (ex–HTTP Canary lineage) | Desktop/mobile (vendor) | Mixed / source incomplete on GitHub | https://github.com/reqable/reqable-app · https://reqable.com | Traffic + REST; treat as **mostly closed** product |
 | Postman | Cross | Proprietary | https://www.postman.com | Closed category leader |
+| Voiden | Desktop (Windows / macOS / Linux) | Apache-2.0 | https://github.com/VoidenHQ/voiden · https://voiden.md | Git-native `.void` files; official offline / no-account API workspace (Electron). Not a drop-in Postman replacement. Harvest 2026-11-30 |
 
 ### 2.7 Bandwidth / iperf / speedtest — **Mixed**
 
