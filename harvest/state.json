@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generation": 60,
-  "updated_at_utc": "2026-12-07T01:02:09.138Z",
+  "generation": 62,
+  "updated_at_utc": "2026-12-07T01:04:11.954Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
-      "content_commit_sha": "5fbe3353389c17a1a856ccab48e3a7959ee5c450",
-      "recorded_at_utc": "2026-11-30T01:04:00.971Z"
+      "content_commit_sha": "0d3c44f63427ca7cf3353b71a0d7fa9a2820477b",
+      "recorded_at_utc": "2026-12-07T01:04:11.954Z"
     },
     "publication": {
-      "content_commit_sha": "5fbe3353389c17a1a856ccab48e3a7959ee5c450",
-      "pages_run_id": "46332487101",
-      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/46332487101",
+      "content_commit_sha": "0d3c44f63427ca7cf3353b71a0d7fa9a2820477b",
+      "pages_run_id": "47726406501",
+      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/47726406501",
       "live_urls": [
-        "https://weiwan-gmail.github.io/software-info/catalog/01-platform-tools/README.html",
-        "https://weiwan-gmail.github.io/software-info/catalog/09-network/README.html",
+        "https://weiwan-gmail.github.io/software-info/catalog/05-games/README.html",
+        "https://weiwan-gmail.github.io/software-info/games.html",
         "https://weiwan-gmail.github.io/software-info/catalog/03-electronics-radio/README.html",
+        "https://weiwan-gmail.github.io/software-info/catalog/01-platform-tools/README.html",
         "https://weiwan-gmail.github.io/software-info/mobile-utility-tools.html",
-        "https://weiwan-gmail.github.io/software-info/oshw-and-print.html",
         "https://weiwan-gmail.github.io/software-info/tools-by-platform.html"
       ],
-      "verified_at_utc": "2026-11-30T01:04:00.971Z",
-      "scope": "2026-11-30 weekly harvest catalog entries (WebRTC Network Limiter, QuadRF, Voiden); not a conversation_catchup scan",
+      "verified_at_utc": "2026-12-07T01:04:11.954Z",
+      "scope": "2026-12-07 weekly harvest catalog entries (Galaxy, sdrtop, Shizako); not a conversation_catchup scan",
       "note": "Points at a verified content SHA, not at a later harvest/state-only commit."
     }
   },
