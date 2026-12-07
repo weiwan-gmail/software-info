@@ -14,6 +14,7 @@ Checked: 2026-08-29 PT. This collects things you can play, modify, or browse as 
 | [itch.io](https://itch.io/) | site | indie store / browser games / jams |
 | [Flashpoint Archive](https://flashpointarchive.org/) | site | preserves web games. The site has claimed 100k+ entries (Flash / Shockwave / HTML5). New site in 2026-06 |
 | [4399](https://www.4399.com/) | site | Chinese browser-game directory. Flashpoint’s fpcurator can collect from here |
+| [Galaxy](https://galaxy.click/) · [galaxy/click](https://codeberg.org/galaxy/click) | site (MIT source) | Incremental / browser-game directory. Official: iframes the game’s original host; no ads or paid features. Optional account features (playtime, completion, non-automatic cloud saves). Harvest 2026-12-07, family 7 |
 | [Kongregate](https://www.kongregate.com/), [Newgrounds](https://www.newgrounds.com/), [Poki](https://poki.com/) | sites | HTML5 / old Flash portals still running |
 
 Internet Archive also has a Flash online library. Poki / CrazyGames are traffic sites. Use them as directories, not as homework.

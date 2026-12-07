@@ -695,6 +695,49 @@ Skipped from the same newsletter: npkill (well-known node_modules / dev-artifact
 Short mobile-utility pass: [F-Droid TWIF week 48 (2026-11-24)](https://f-droid.org/2026/11/24/twif.html) plus [offa/android-foss](https://github.com/offa/android-foss) commits since 2026-11-16. Newly added network/SSH utilities (NetLens, rassh, MangoSSH, White List?) were below this catalog's star bar and were not published. No new mobile row this week; L×Box appears only as a TWIF update of an existing entry. No mobile coverage watermark.
 
 
+### 2026-12-07 · conversation catch-up
+
+Accessible Researcher user-facing history since the 2026-11-30 harvest was searched. The only new user topic in that interval was a question about where a call-chain RPC had been discussed (existing project work, not a new product). This is **not** a complete record-by-record bootstrap of the full transcript, so the conversation catch-up watermark stays null. Official docs for the items below were rechecked 2026-12-07. Frozen domain 11 not expanded. Do not install these programs from this harvest.
+
+### 2026-12-07 · source 7 (itch.io / Flashpoint / game prototypes)
+
+Family **7** ledger-era pass. Incremental jam pages, itch.io browser/prototype engine listings, Flashpoint curator-tool docs, and FOSDEM 2026 Gaming / Embedded talks were reviewed. Official URLs rechecked 2026-12-07. This weekly family pass does **not** set the eight-family processed-through watermark (itch.io and Flashpoint were sampled, not exhaustively paginated).
+
+- Name: Galaxy (galaxy.click)
+- Platform: Web (incremental / browser-game directory)
+- Site or repo: https://galaxy.click · source https://codeberg.org/galaxy/click
+- Paid: free open source (MIT)
+- Source: family 7 — Incremental Game Jam pages point at galaxy as an aggregator; official site and Codeberg repo verified 2026-12-07
+- Date: 2026-12-07
+- Learnable slice: a curated incremental/browser-game directory that iframes each game's **original host** instead of re-hosting a second copy. Optional account features include playtime and completion tracking, and **non-automatic** cloud saves. Distinct from the itch.io store, Flashpoint Archive, and Steam. Official user-count / hours-played figures are project claims, not independent measurements
+
+Skipped after official-URL checks: jamshell (0 star, below bar); HABBengine and Sanctuary Engine (itch listings without an established public source tree); Fluorite (https://fluorite.game/ — FOSDEM 2026 talk and site still say “More coming soon”; no public engine source or license to catalog, despite “open-source” announcements); Litecanvas and IncrementalDB (reviewed; not published this week in order to keep the family yield to one directory row).
+
+### 2026-12-07 · exploratory source + mobile sweep
+
+Exploratory source (does not replace family 7): first bounded pass on [Terminal Trove new tools](https://terminaltrove.com/new/) and the [sdrtop listing](https://terminaltrove.com/sdrtop/). One catalog row this week; the source is a productive candidate for later supplementary rotation, with no coverage watermark. Well-known tools already on typical CLI shortlists (yq, trurl, dasel, mycli, rustic, iptraf-ng, and similar) were not treated as harvest targets. adbtop and termtastic were identified with official URLs and left un-published this week to stay within the usual B/C yield.
+
+- Name: sdrtop
+- Platform: Linux (x86-64 and Raspberry Pi official). macOS is unofficial (tested by users; the author has not run it with a radio on macOS). A Termux build is documented, but official docs say a root-capable USB stack is needed to reach the radio
+- Site or repo: https://github.com/musithang/sdrtop · https://terminaltrove.com/sdrtop/
+- Paid: free open source (GPL-3.0-or-later)
+- Source: https://terminaltrove.com/sdrtop/ — Terminal Trove (Tool of the Week listing); 442 star on 2026-12-07
+- Date: 2026-12-07
+- Learnable slice: a terminal bench for SDR hardware (spectrum, waterfall, lab panels, SigMF recording, and observer mode when another app holds the radio) — not a GNU Radio flowgraph host and not a receiver app like SDR#. Official hardware table distinguishes radios **tested on a desk** from SoapySDR **beta** devices written from the API and not yet owned. The GitHub description still says early development. Device “measured” pages are official, not independent lab results. Official NET-mode wording: it does not transmit and does not join networks. Product row: [03-electronics-radio](/catalog/03-electronics-radio/README) §3.5
+
+Short mobile-utility pass: [F-Droid TWIF week 49 (2026-12-01)](https://f-droid.org/2026/12/01/twif.html) plus [offa/android-foss](https://github.com/offa/android-foss) commits since 2026-11-30.
+
+- Name: Shizako
+- Platform: Android 7+ (F-Droid). Wireless-debugging activation is documented for Android 11+
+- Site or repo: https://github.com/cr1437/Shizako · https://cr1437.github.io/Shizako/ · F-Droid `com.churan.shizako`
+- Paid: free open source (Apache-2.0). NOTICE: a Shizuku fork with a renamed application id and permissions
+- Source: F-Droid TWIF week 49 (added 2026-11-30 / news 2026-12-01); 224 star on 2026-12-07
+- Date: 2026-12-07
+- Learnable slice: a Shizuku-API-compatible privilege helper that is on F-Droid (upstream Shizuku is not, for licensing reasons). Official activation paths are wireless debugging, computer ADB, root, or Dhizuku device-owner mode; apps must be authorized per package. Current official NOTICE says it uses only its own provider authority and **can** be installed beside official Shizuku; the F-Droid package-page blurb still describes an older “cannot be installed alongside official Shizuku” behavior — do not treat that listing as current. “Near-root” and zero-change API compatibility are official claims, not tests from this harvest. Distinct from Universal Installer and De1984. Not a VPN
+
+Skipped after official-URL checks: CarbonPanel (18 star), Rakkyo (4 star), Unbar (57 star, created 2026-11-22), and Yet Another LuCI App (45 star) as below this catalog’s usual bar; XFiles and Clipy met a modest star count but were not published this week (short pass kept to one new mobile row). Kiwix appeared in the same TWIF as a newly packaged known project, not as an unfamiliar harvest target.
+
+
 ---
 
 ## 9. Other classes (seeds)

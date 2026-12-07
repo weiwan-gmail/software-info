@@ -305,6 +305,12 @@ Catalog draft for continuous harvest of phone utility apps in the network / hard
 
 **Note:** Droidspaces targets native Linux namespaces on Android (often root/KernelSU). Learnable for Wei: container config screens + networking modes, not “cross-platform GUI”.
 
+### 2.29 Privileged APIs / Shizuku-compatible — **OSS**
+
+| App | Platform | License | URL | Learnable slice |
+|-----|----------|---------|-----|-----------------|
+| Shizako | Android 7+ | Apache-2.0 | https://github.com/cr1437/Shizako · https://cr1437.github.io/Shizako/ · F-Droid `com.churan.shizako` | Shizuku-API-compatible privilege helper on F-Droid (upstream Shizuku is not). Per-app authorization; official activation: wireless debugging (Android 11+), computer ADB, root, or Dhizuku device-owner mode. Current official NOTICE: own provider authority, can sit beside official Shizuku — the F-Droid page blurb may still describe older exclusivity. Official API-compatibility and “near-root” wording are not tests from this harvest. Distinct from Universal Installer and De1984. Harvest 2026-12-07 |
+
 ## 3. Adjacent categories to keep watching (weekly harvest)
 
 - **USB gadget / RNDIS / Ethernet-over-USB** utilities and carplay/android-auto reverse-tethering tools  

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 35,
-  "updated_at_utc": "2026-11-30T01:04:00.971Z",
+  "generation": 60,
+  "updated_at_utc": "2026-12-07T01:02:09.138Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -28,54 +28,54 @@
   "streams": {
     "conversation_catchup": {
       "kind": "conversation_catchup",
-      "status": "uninitialized",
+      "status": "partial",
       "bootstrap_needed": true,
       "processed_through_utc": null,
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-11-30T00:51:47.986Z",
+        "run_start_utc": "2026-12-07T01:02:09.138Z",
         "pages_complete": false,
-        "extracted_count": 1,
+        "extracted_count": 0,
         "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-11-30T00:51:47.986Z"
+        "to_utc": "2026-12-07T01:02:09.138Z"
       },
       "last_complete_run": null,
-      "note": "2026-11-30: searchable Researcher history since the 2026-11-23 harvest was queried (not a record-by-record bootstrap of the full transcript). Published WebRTC Network Limiter. processed_through_utc stays null; bootstrap_needed remains true."
+      "note": "2026-12-07: searchable Researcher user-facing history since the 2026-11-30 harvest was queried (not a record-by-record bootstrap of the full transcript). Only one new user topic (call-chain RPC location; existing project work, not a new product). No conversation publication. processed_through_utc stays null; bootstrap_needed remains true."
     },
     "eight_family_rotation": {
       "kind": "source_rotation",
-      "status": "idle",
+      "status": "partial",
       "bootstrap_needed": false,
       "processed_through_utc": null,
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-11-30T00:51:47.986Z",
+        "run_start_utc": "2026-12-07T01:02:09.138Z",
         "pages_complete": false,
-        "extracted_count": 3,
+        "extracted_count": 7,
         "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-11-30T00:51:47.986Z"
+        "to_utc": "2026-12-07T01:02:09.138Z"
       },
       "last_complete_run": null,
       "family_count": 8,
-      "last_completed_family": 6,
-      "next_family": 7,
-      "last_completed_date": "2026-11-30",
+      "last_completed_family": 7,
+      "next_family": 8,
+      "last_completed_date": "2026-12-07",
       "last_completed_timezone": "Asia/Shanghai",
-      "reported_last_run_local": "2026-11-30 08:51 Asia/Shanghai",
-      "reported_last_run_utc": "2026-11-30T00:51:47.986Z",
+      "reported_last_run_local": "2026-12-07 08:52 Asia/Shanghai",
+      "reported_last_run_utc": "2026-12-07T01:02:09.138Z",
       "pointer_basis": "ledger_era_family_pass",
       "evidence": {
         "kind": "ledger_era_family_pass",
-        "summary": "Family 6 pass 2026-11-30 Asia/Shanghai: Crowd Supply campaign pages, OSHWA/Hackaday.io search hits, awesome-electronics (no new tool entries since 2026-10-05), sampled awesome-3d-printing additions. Published QuadRF. Skipped USBridge-KVM 2.0 and ZuluSCSI Blaster Ultra Lite OSHW (below bar). Crowd Supply homepage returned HTTP 403 and was not exhaustively paginated, so processed_through_utc stays null.",
-        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 · source 8 are older than the 2026-11-16 family-4, 2026-11-23 family-5, and 2026-11-30 family-6 completions and must not overwrite the pointer."
+        "summary": "Family 7 pass 2026-12-07 Asia/Shanghai: Incremental Game Jam pages, itch.io browser/prototype listings, Flashpoint curator-tool docs, and FOSDEM 2026 Gaming/Embedded talks. Published Galaxy (galaxy.click). Skipped jamshell (below bar), HABBengine/Sanctuary (no established public source), Fluorite (source not released), Litecanvas and IncrementalDB (operator_skip, yield cap). itch.io and Flashpoint were sampled, not exhaustively paginated, so processed_through_utc stays null.",
+        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 · source 8 are older than the 2026-11-16 family-4, 2026-11-23 family-5, 2026-11-30 family-6, and 2026-12-07 family-7 completions and must not overwrite the pointer."
       },
       "families": [
         {
@@ -111,47 +111,47 @@
           "label": "source 8 (heading unnamed; 2026-10-19 catalog rows)"
         }
       ],
-      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 6 on 2026-11-30), not max heading number in the synced catalog. processed_through_utc stays null because Crowd Supply was not exhaustively paginated."
+      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 7 on 2026-12-07), not max heading number in the synced catalog. processed_through_utc stays null because itch.io/Flashpoint were not exhaustively paginated."
     },
     "weekly_exploratory": {
       "kind": "exploratory_sources",
-      "status": "uninitialized",
+      "status": "partial",
       "bootstrap_needed": true,
       "processed_through_utc": null,
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-11-30T00:51:47.986Z",
+        "run_start_utc": "2026-12-07T01:02:09.138Z",
         "pages_complete": false,
-        "extracted_count": 2,
+        "extracted_count": 3,
         "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-11-30T00:51:47.986Z"
+        "to_utc": "2026-12-07T01:02:09.138Z"
       },
       "last_complete_run": null,
-      "note": "2026-11-30 first pass: Console.dev newsletter https://console.dev/newsletter/2026-11-26 (English devtools reviews). Published Voiden. Skipped npkill (operator_skip, well-known). Source is a productive candidate for later supplementary rotation. No coverage watermark."
+      "note": "2026-12-07 first pass: Terminal Trove https://terminaltrove.com/new/ and https://terminaltrove.com/sdrtop/ (English terminal-tool curator). Published sdrtop. Identified adbtop and termtastic (operator_skip, yield cap). Well-known CLI shortlist tools were not treated as harvest targets. Source is a productive candidate for later supplementary rotation. No coverage watermark."
     },
     "mobile_utility": {
       "kind": "mobile_utility_pass",
-      "status": "uninitialized",
+      "status": "partial",
       "bootstrap_needed": true,
       "processed_through_utc": null,
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-11-30T00:51:47.986Z",
+        "run_start_utc": "2026-12-07T01:02:09.138Z",
         "pages_complete": false,
-        "extracted_count": 4,
+        "extracted_count": 7,
         "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-11-30T00:51:47.986Z"
+        "to_utc": "2026-12-07T01:02:09.138Z"
       },
       "last_complete_run": null,
-      "note": "2026-11-30 short pass: F-Droid TWIF 2026-11-24 (week 48) plus android-foss commits since 2026-11-16. No new mobile publication. Skipped NetLens, rassh, MangoSSH, and White List? (below bar). No coverage watermark."
+      "note": "2026-12-07 short pass: F-Droid TWIF 2026-12-01 (week 49) plus android-foss commits since 2026-11-30. Published Shizako. Skipped CarbonPanel, Rakkyo, Unbar, and YALA (below bar). Skipped XFiles and Clipy (operator_skip, yield cap). No mobile coverage watermark."
     }
   },
   "queue": [
@@ -1144,6 +1144,241 @@
       "verification_date_utc": null,
       "content_commit_sha": null,
       "notes": "TWIF 48 whitelist-only mobile internet probe; 42 star on 2026-11-30"
+    },
+    {
+      "canonical_url": "https://galaxy.click",
+      "aliases": [
+        "https://codeberg.org/galaxy/click"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": "2026-12-07",
+      "content_commit_sha": null,
+      "notes": "B family 7: incremental/browser-game directory; iframes original host; MIT"
+    },
+    {
+      "canonical_url": "https://fluorite.game",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "FOSDEM 2026 / site still More coming soon; no public engine source or license"
+    },
+    {
+      "canonical_url": "https://github.com/munimtechnologies/jamshell",
+      "aliases": [
+        "https://munimv2.itch.io/jamshell"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "0 star; AI-agent-made jam starter"
+    },
+    {
+      "canonical_url": "https://github.com/litecanvas/game-engine",
+      "aliases": [
+        "https://litecanvas.js.org",
+        "https://bills.itch.io/litecanvas"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "Reviewed (~81 star MIT canvas engine); not published this week to keep family yield to one directory row"
+    },
+    {
+      "canonical_url": "https://mdawg74.itch.io/habbengine",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "itch kit; no established public source tree found"
+    },
+    {
+      "canonical_url": "https://fraternitygames.itch.io/sanctuary-engine",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "itch listing; no official public source tree found"
+    },
+    {
+      "canonical_url": "https://incrementaldb.com",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "Incremental directory overlap with galaxy; OSS not verified"
+    },
+    {
+      "canonical_url": "https://github.com/musithang/sdrtop",
+      "aliases": [
+        "https://terminaltrove.com/sdrtop"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": "2026-12-07",
+      "content_commit_sha": null,
+      "notes": "C: Terminal Trove first pass / Tool of the Week; Rust SDR TUI; GPL-3.0-or-later; 442 star 2026-12-07"
+    },
+    {
+      "canonical_url": "https://github.com/aabolfazl/adbtop",
+      "aliases": [
+        "https://terminaltrove.com/adbtop"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "Identified on Terminal Trove; not published this week to stay within B/C yield"
+    },
+    {
+      "canonical_url": "https://github.com/acelot/termtastic",
+      "aliases": [
+        "https://termtastic.app",
+        "https://terminaltrove.com/termtastic"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "Identified on Terminal Trove; not published this week to stay within B/C yield"
+    },
+    {
+      "canonical_url": "https://github.com/cr1437/shizako",
+      "aliases": [
+        "https://cr1437.github.io/Shizako",
+        "https://f-droid.org/packages/com.churan.shizako"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": "2026-12-07",
+      "content_commit_sha": null,
+      "notes": "Mobile TWIF 49: Shizuku-API-compatible privilege helper on F-Droid; Apache-2.0; 224 star 2026-12-07"
+    },
+    {
+      "canonical_url": "https://github.com/leodenglovescode/carbonpanel",
+      "aliases": [
+        "https://f-droid.org/packages/dev.carbonpanel",
+        "https://carbonpanel.org"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "18 star"
+    },
+    {
+      "canonical_url": "https://github.com/mhatta/rakkyo",
+      "aliases": [
+        "https://f-droid.org/packages/org.mhatta.rakkyo"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "4 star"
+    },
+    {
+      "canonical_url": "https://github.com/viahamed/unbar",
+      "aliases": [
+        "https://unbar.cc",
+        "https://f-droid.org/packages/com.breakthebarriers.unbar"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "57 star; created 2026-11-22"
+    },
+    {
+      "canonical_url": "https://github.com/nightcodex7/yala",
+      "aliases": [
+        "https://f-droid.org/packages/com.nightcode.luci"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "45 star"
+    },
+    {
+      "canonical_url": "https://github.com/local1stdotapp/xfiles",
+      "aliases": [
+        "https://f-droid.org/packages/app.local1st.files"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "Modest star count; short pass kept to one new mobile row (Shizako)"
+    },
+    {
+      "canonical_url": "https://github.com/junweiup/clipy",
+      "aliases": [
+        "https://junweiup.github.io/Clipy"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-07T01:02:09.138Z",
+      "accounted_at_utc": "2026-12-07T01:02:09.138Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "android-foss File Sharing add 2026-12-04; short pass kept to one new mobile row"
     }
   ],
   "notes": [
@@ -1151,6 +1386,7 @@
     "2026-11-22 known-list backfill accounted in queue. conversation_catchup.processed_through_utc stays null: this list is not a completed transcript scan.",
     "Private pagination/tie-break tokens live only under harvest/private/ and must never be staged.",
     "2026-11-23 weekly harvest: conversation catch-up published A2UI, Yobiru, Dock; family 5 published LxBox and advanced last_completed_family 5 -> next 6; exploratory selfh.st weekly first pass yield 0; conversation/exploratory/mobile watermarks stay unset.",
-    "2026-11-30 weekly harvest: conversation catch-up published WebRTC Network Limiter; family 6 published QuadRF and advanced last_completed_family 6 -> next 7; exploratory console.dev published Voiden; mobile TWIF 48 yield 0 published; conversation/exploratory/mobile/eight-family watermarks stay unset."
+    "2026-11-30 weekly harvest: conversation catch-up published WebRTC Network Limiter; family 6 published QuadRF and advanced last_completed_family 6 -> next 7; exploratory console.dev published Voiden; mobile TWIF 48 yield 0 published; conversation/exploratory/mobile/eight-family watermarks stay unset.",
+    "2026-12-07 weekly harvest: conversation catch-up found no new product (RPC-location question only); family 7 published Galaxy and advanced last_completed_family 7 -> next 8; exploratory Terminal Trove published sdrtop; mobile TWIF 49 published Shizako; conversation/exploratory/mobile/eight-family watermarks stay unset."
   ]
 }

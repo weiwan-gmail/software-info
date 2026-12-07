@@ -70,6 +70,8 @@ Harvest 2026-11-30 (source 6): **QuadRF** (Scale RF) — modular 4×4 MIMO SDR t
 
 **Open source:** GNU Radio 6,242 · OpenWebRX 1,313
 
+Harvest 2026-12-07 (exploratory: Terminal Trove): **sdrtop** — Rust terminal bench for SDR hardware (spectrum, waterfall, lab panels, SigMF recording, observer mode). License **GPL-3.0-or-later**. Official platforms: x86-64 Linux and Raspberry Pi; macOS unofficial; Termux is documented but needs a root-capable USB stack to reach the radio. Official hardware table separates radios tested on a desk from SoapySDR beta (API-written, not necessarily owned). The repository description still says early development. Official “measured” pages and NET-mode “does not transmit / does not join” wording are project claims, not tests from this harvest. Not GNU Radio and not SDR#. [musithang/sdrtop](https://github.com/musithang/sdrtop) 442 star (2026-12-07) · [Terminal Trove](https://terminaltrove.com/sdrtop/). Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1.
+
 **Free closed-source**
 
 | Name | Site | Notes |

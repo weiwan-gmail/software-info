@@ -6,7 +6,7 @@ Detail table: [games.md](../../games.md). Do not treat Steam bestsellers as home
 
 **Open-source lists:** awesome-open-source-games 3,038 · awesome-godot 10,665 · awesome-gameserver-cn 1,957
 
-**Free portals / preservation:** [itch.io](https://itch.io/) (store; free and paid indie games) · [4399](https://www.4399.com/) · Kongregate · Newgrounds · Poki · [Flashpoint Archive](https://flashpointarchive.org/)
+**Free portals / preservation:** [itch.io](https://itch.io/) (store; free and paid indie games) · [Galaxy](https://galaxy.click/) (incremental / browser-game directory; MIT source at [galaxy/click](https://codeberg.org/galaxy/click); harvest 2026-12-07) · [4399](https://www.4399.com/) · Kongregate · Newgrounds · Poki · [Flashpoint Archive](https://flashpointarchive.org/)
 
 **Open source (self-hosted web UI):** [darkraise/flashpoint-web](https://github.com/darkraise/flashpoint-web) (GPL-3.0) sits on a local Flashpoint Archive. Demo: https://flash.quangtc.dev. Detail: [games.md](../../games.md) §5.
 

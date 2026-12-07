@@ -40,15 +40,15 @@ describe('committed ledger', () => {
     const state = loadState(root)
     assert.equal(state.streams.conversation_catchup.processed_through_utc, null)
     assert.equal(state.streams.conversation_catchup.bootstrap_needed, true)
-    assert.equal(state.streams.eight_family_rotation.last_completed_family, 6)
-    assert.equal(state.streams.eight_family_rotation.next_family, 7)
+    assert.equal(state.streams.eight_family_rotation.last_completed_family, 7)
+    assert.equal(state.streams.eight_family_rotation.next_family, 8)
     assert.equal(state.streams.eight_family_rotation.processed_through_utc, null)
     assert.equal(state.streams.eight_family_rotation.pointer_basis, 'ledger_era_family_pass')
-    assert.equal(state.streams.eight_family_rotation.last_completed_date, '2026-11-30')
+    assert.equal(state.streams.eight_family_rotation.last_completed_date, '2026-12-07')
     assert.equal(state.clocks.publication.content_commit_sha, '5fbe3353389c17a1a856ccab48e3a7959ee5c450')
     assert.match(state.clocks.publication.scope, /not a conversation_catchup/)
-    assert.equal(state.queue.filter((q) => q.status === 'published').length, 51)
-    assert.equal(state.queue.filter((q) => q.status === 'skipped').length, 21)
+    assert.equal(state.queue.filter((q) => q.status === 'published').length, 54)
+    assert.equal(state.queue.filter((q) => q.status === 'skipped').length, 35)
     assert.equal(state.queue.filter((q) => q.status === 'pending').length, 0)
     assert.ok(
       state.queue.some(
@@ -84,6 +84,10 @@ describe('committed ledger', () => {
     assert.ok(urls.has('https://github.com/scalerf/quadrf'))
     assert.ok(urls.has('https://github.com/voidenhq/voiden'))
     assert.ok(urls.has('https://chromewebstore.google.com/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia'))
+    assert.ok(urls.has('https://galaxy.click'))
+    assert.ok(urls.has('https://codeberg.org/galaxy/click'))
+    assert.ok(urls.has('https://github.com/musithang/sdrtop'))
+    assert.ok(urls.has('https://github.com/cr1437/shizako'))
   })
 
   it('does not guess a processed-through timestamp in the bootstrap stream', () => {
@@ -383,17 +387,17 @@ describe('validation guards', () => {
 })
 
 describe('eight-family pointer', () => {
-  it('uses the 2026-11-30 family-6 completion, not older source-8 headings', () => {
-    assert.equal(nextFamily(5), 6)
+  it('uses the 2026-12-07 family-7 completion, not older source-8 headings', () => {
     assert.equal(nextFamily(6), 7)
+    assert.equal(nextFamily(7), 8)
     assert.equal(nextFamily(8), 1)
     const state = loadState(root)
-    assert.equal(state.streams.eight_family_rotation.next_family, nextFamily(6))
+    assert.equal(state.streams.eight_family_rotation.next_family, nextFamily(7))
     assert.notEqual(state.streams.eight_family_rotation.next_family, nextFamily(8))
     assert.match(state.streams.eight_family_rotation.evidence.not_used_as_pointer, /2026-10-19/)
     const heading = readFileSync(join(root, 'content/tools-by-platform.md'), 'utf8')
     assert.match(heading, /### 2026-10-19 · source 8/)
-    assert.match(heading, /### 2026-11-23 · source 5/)
     assert.match(heading, /### 2026-11-30 · source 6/)
+    assert.match(heading, /### 2026-12-07 · source 7/)
   })
 })
