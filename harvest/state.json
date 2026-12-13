@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 62,
-  "updated_at_utc": "2026-12-07T01:04:11.954Z",
+  "generation": 66,
+  "updated_at_utc": "2026-12-13T12:50:00.000Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -34,17 +34,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-07T01:02:09.138Z",
+        "run_start_utc": "2026-12-13T12:50:00.000Z",
         "pages_complete": false,
-        "extracted_count": 0,
+        "extracted_count": 2,
         "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-07T01:02:09.138Z"
+        "to_utc": "2026-12-13T12:50:00.000Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-07: searchable Researcher user-facing history since the 2026-11-30 harvest was queried (not a record-by-record bootstrap of the full transcript). Only one new user topic (call-chain RPC location; existing project work, not a new product). No conversation publication. processed_through_utc stays null; bootstrap_needed remains true."
+      "note": "2026-12-13: explicit request to catalog VMPal and Sculta (formerly Forma). Both published. Not a record-by-record bootstrap of the full transcript. processed_through_utc stays null; bootstrap_needed remains true."
     },
     "eight_family_rotation": {
       "kind": "source_rotation",
@@ -1379,6 +1379,38 @@
       "verification_date_utc": null,
       "content_commit_sha": null,
       "notes": "android-foss File Sharing add 2026-12-04; short pass kept to one new mobile row"
+    },
+    {
+      "canonical_url": "https://vmpal.com",
+      "aliases": [
+        "https://vmpal.com/download",
+        "https://vmpal.com/pricing",
+        "https://vmpal.com/blog/why-vmpal-is-free",
+        "https://github.com/tableplus/vmpal-issue-tracker"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-13T12:50:00.000Z",
+      "accounted_at_utc": "2026-12-13T12:50:00.000Z",
+      "verification_date_utc": "2026-12-13",
+      "content_commit_sha": null,
+      "notes": "Closed-source TablePlus desktop VM; individual free since 2026-12-06; Fleet $6/device/month; not open source; Mac Apple silicon macOS 26+; Windows/Linux hosts Alpha"
+    },
+    {
+      "canonical_url": "https://github.com/wrong-nebula/sculta",
+      "aliases": [
+        "https://github.com/wrong-nebula/forma",
+        "https://npmjs.com/package/sculta-3d"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-13T12:50:00.000Z",
+      "accounted_at_utc": "2026-12-13T12:50:00.000Z",
+      "verification_date_utc": "2026-12-13",
+      "content_commit_sha": null,
+      "notes": "Pure-Rust headless polyhedral modeling for agents; formerly Forma; GPL-3.0-or-later; issue 362 relicensing still open; 22007 star 2026-12-13"
     }
   ],
   "notes": [
@@ -1387,6 +1419,7 @@
     "Private pagination/tie-break tokens live only under harvest/private/ and must never be staged.",
     "2026-11-23 weekly harvest: conversation catch-up published A2UI, Yobiru, Dock; family 5 published LxBox and advanced last_completed_family 5 -> next 6; exploratory selfh.st weekly first pass yield 0; conversation/exploratory/mobile watermarks stay unset.",
     "2026-11-30 weekly harvest: conversation catch-up published WebRTC Network Limiter; family 6 published QuadRF and advanced last_completed_family 6 -> next 7; exploratory console.dev published Voiden; mobile TWIF 48 yield 0 published; conversation/exploratory/mobile/eight-family watermarks stay unset.",
-    "2026-12-07 weekly harvest: conversation catch-up found no new product (RPC-location question only); family 7 published Galaxy and advanced last_completed_family 7 -> next 8; exploratory Terminal Trove published sdrtop; mobile TWIF 49 published Shizako; conversation/exploratory/mobile/eight-family watermarks stay unset."
+    "2026-12-07 weekly harvest: conversation catch-up found no new product (RPC-location question only); family 7 published Galaxy and advanced last_completed_family 7 -> next 8; exploratory Terminal Trove published sdrtop; mobile TWIF 49 published Shizako; conversation/exploratory/mobile/eight-family watermarks stay unset.",
+    "2026-12-13 conversation catch-up: published VMPal and Sculta on an explicit catalog request. Not a completed transcript scan; conversation/exploratory/mobile/eight-family watermarks stay unset. Family pointer remains 7 completed / next 8."
   ]
 }

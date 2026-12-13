@@ -1,6 +1,6 @@
 # 9. Network & self-hosting
 
-Checked: 2026-10-02 PT (overlay comparison + mitmproxy addendum). Numa DNS addendum 2026-10-17 PT. Harvest 2026-10-19: hardware KVM, VMs/containers, SMS/webhook. Older entries’ stars may still be the 2026-08-29 snapshot. Company-toy detail is in [awesome-and-orgs.md](../../awesome-and-orgs.md) section 4. Do not invent prices.
+Checked: 2026-10-02 PT (overlay comparison + mitmproxy addendum). Numa DNS addendum 2026-10-17 PT. Harvest 2026-10-19: hardware KVM, VMs/containers, SMS/webhook. VMPal addendum 2026-12-13. Older entries’ stars may still be the 2026-08-29 snapshot. Company-toy detail is in [awesome-and-orgs.md](../../awesome-and-orgs.md) section 4. Do not invent prices.
 
 Also see the phone-side utility taxonomy: [mobile-utility-tools.md](../../mobile-utility-tools.md) (remote desktop, Wi‑Fi, FTP, VPN, HTTP, iperf, GPS, and adjacent). Stack notes for settings/binding: [ui-settings-binding-stacks.md](../../ui-settings-binding-stacks.md).
 
@@ -289,7 +289,15 @@ Harvest 2026-10-19. Stars as of 2026-10-19 GitHub API. Do not invent prices.
 | [lxc/incus](https://github.com/lxc/incus) | 6,430 | Apache-2.0 | LXD community fork: unified system-container + VM manager |
 | [lxc/lxc](https://github.com/lxc/lxc) | 5,275 | LGPL-2.1 / GPL-2.0 (both license files in the repo; per-file) | Linux system-container userspace (namespaces / cgroups tools and library). Incus sits on it |
 
-**Free closed-source / paid:** none added in this harvest. Do not invent prices.
+**Free closed-source / paid:** none added in the 2026-10-19 harvest. Do not invent prices.
+
+Harvest 2026-12-13 (desktop VM). Official pages rechecked 2026-12-13. Do not install this program from this harvest. Distinct from Multipass / WSL / Incus / Firecracker in the table above and from Kiri / Lima in [§9.11](#_9-11-small-host-lab-cloud-harvest-2026-11-22). Frozen [11-lang-compare](../11-lang-compare/README.md) not expanded.
+
+**Free closed-source / paid**
+
+| Name | Site | Form | Notes |
+|---|---|---|---|
+| VMPal (also vmpal) | [vmpal.com](https://vmpal.com/) · [download](https://vmpal.com/download) · [pricing](https://vmpal.com/pricing) · [free announcement](https://vmpal.com/blog/why-vmpal-is-free) · issues [TablePlus/VMPal-issue-tracker](https://github.com/TablePlus/VMPal-issue-tracker) | **Closed source.** Since **2026-12-06**, **free** for individuals, students, teachers, and non-profits, including commercial work. Teams and companies: **VMPal Fleet**, **$6 per device per month** (pricing page). Enterprise: custom pricing (amount not stated) | TablePlus desktop VM, positioned for Apple silicon and AI agents. Mac release: **Apple silicon** and **macOS 26 or later**. **Windows host** and **Linux host** are **Alpha** (download page: Windows 10+ x64 or Arm; Linux Ubuntu 24.04+ or other recent distros, x64 or Arm, AppImage; early release, expect bugs). Issue tracker only — no product source. Pricing page: they will open source it “when the time is right.” Blog: they are “seriously considering” it. **Not open source now.** **Official claims, not measured here:** run macOS, Windows 11, Ubuntu, and Fedora on a Mac; snapshots, clones, shared folders; built-in container engine as a Docker Desktop alternative; MCP and CLI for agents; SSH remote control. Learnable slice: a closed-source desktop VM plus agent MCP/CLI, not a second Kiri and not Multipass |
 
 ## 9.7 SMS / webhook infrastructure
 
@@ -363,7 +371,7 @@ Stars as of 2026-11-22 GitHub API.
 
 **Example combination (not a tested stack):** Lima or Kiri for containers on a mini host · Compose files · Caddy or Pangolin for ingress · Kanidm for identity · Garage **or** Silo **or** RustFS for S3 (pick by license/lineage in §9.8) · Meilisearch or Quickwit · NATS · Forgejo + Woodpecker. Use Flux CD / K3s / k0s only if you actually want Kubernetes.
 
-**Paid:** Kiri site lists the app as free (beta). Komodo has no recorded paid SKU here. Do not invent prices.
+**Paid:** Kiri site lists the app as free (beta). Komodo has no recorded paid SKU here. Do not invent prices. Desktop VMPal (closed-source; claimed Docker Desktop alternative) is in [§9.6](#_9-6-vms-containers-sandboxes), not this table.
 
 ## 9.12 Agent communication (harvest 2026-11-23)
 

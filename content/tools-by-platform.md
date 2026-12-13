@@ -737,6 +737,26 @@ Short mobile-utility pass: [F-Droid TWIF week 49 (2026-12-01)](https://f-droid.o
 
 Skipped after official-URL checks: CarbonPanel (18 star), Rakkyo (4 star), Unbar (57 star, created 2026-11-22), and Yet Another LuCI App (45 star) as below this catalog’s usual bar; XFiles and Clipy met a modest star count but were not published this week (short pass kept to one new mobile row). Kiwix appeared in the same TWIF as a newly packaged known project, not as an unfamiliar harvest target.
 
+### 2026-12-13 · conversation catch-up
+
+Explicit request to catalog two products. Official docs rechecked 2026-12-13. This is **not** a complete record-by-record bootstrap of the full transcript, so the conversation catch-up watermark stays null. Frozen domain 11 not expanded. Do not install these programs from this harvest. Neither official URL was already in the catalog.
+
+- Name: VMPal (also vmpal)
+- Platform: Mac (Apple silicon, macOS 26+). Windows host and Linux host are Alpha (Windows 10+ x64 or Arm; Linux Ubuntu 24.04+ or other recent distros, x64 or Arm)
+- Site or repo: https://vmpal.com/ · https://vmpal.com/download · https://vmpal.com/pricing · https://vmpal.com/blog/why-vmpal-is-free · https://github.com/TablePlus/VMPal-issue-tracker
+- Paid: closed source. Since 2026-12-06, free for individuals, students, teachers, and non-profits, including commercial work. Teams and companies: VMPal Fleet, $6 per device per month (pricing page). Enterprise custom pricing not recorded. Pricing page says they will open source it when the time is right; the blog says they are seriously considering it. Not open source now
+- Source: conversation catch-up (explicit catalog request)
+- Date: 2026-12-13
+- Learnable slice: TablePlus desktop VM plus agent MCP/CLI and a claimed Docker Desktop-class container engine. Official guest/OS, snapshot, clone, shared-folder, MCP, CLI, and SSH-remote claims are vendor wording, not measurements from this harvest. Distinct from Multipass, WSL, Incus, Firecracker, Lima, and Kiri. Product row: [09-network](/catalog/09-network/README) §9.6
+
+- Name: Sculta (formerly Forma)
+- Platform: CLI / MCP / npm WASM (`sculta-3d`); no GUI in the official surfaces checked here
+- Site or repo: https://github.com/wrong-nebula/sculta · https://www.npmjs.com/package/sculta-3d · https://github.com/wrong-nebula/forma (redirects to sculta)
+- Paid: free open source (GPL-3.0-or-later). Issue #362 proposes MIT OR Apache-2.0 and is still open
+- Source: conversation catch-up (explicit catalog request); 22,007 star on 2026-12-13
+- Date: 2026-12-13
+- Learnable slice: pure-Rust headless polyhedral modeling for agents (CLI, MCP, WASM), not a Blender rewrite/fork/wrapper and not OpenSCAD. `.blend` is export-only through a local Blender that imports `.glb`; Sculta does not read existing `.blend` files. README speed/size/memory/token tables are the authors' own benchmarks, not reproduced here. Product row: [04-fabrication](/catalog/04-fabrication/README) §4.7
+
 
 ---
 

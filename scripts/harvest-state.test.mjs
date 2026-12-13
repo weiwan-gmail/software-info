@@ -47,7 +47,7 @@ describe('committed ledger', () => {
     assert.equal(state.streams.eight_family_rotation.last_completed_date, '2026-12-07')
     assert.equal(state.clocks.publication.content_commit_sha, '0d3c44f63427ca7cf3353b71a0d7fa9a2820477b')
     assert.match(state.clocks.publication.scope, /not a conversation_catchup/)
-    assert.equal(state.queue.filter((q) => q.status === 'published').length, 54)
+    assert.equal(state.queue.filter((q) => q.status === 'published').length, 56)
     assert.equal(state.queue.filter((q) => q.status === 'skipped').length, 35)
     assert.equal(state.queue.filter((q) => q.status === 'pending').length, 0)
     assert.ok(
@@ -88,6 +88,24 @@ describe('committed ledger', () => {
     assert.ok(urls.has('https://codeberg.org/galaxy/click'))
     assert.ok(urls.has('https://github.com/musithang/sdrtop'))
     assert.ok(urls.has('https://github.com/cr1437/shizako'))
+    assert.ok(urls.has('https://vmpal.com'))
+    assert.ok(urls.has('https://github.com/tableplus/vmpal-issue-tracker'))
+    assert.ok(urls.has('https://github.com/wrong-nebula/sculta'))
+    assert.ok(urls.has('https://github.com/wrong-nebula/forma'))
+    assert.ok(urls.has('https://npmjs.com/package/sculta-3d'))
+    assert.ok(
+      state.queue.some(
+        (q) => q.canonical_url === 'https://vmpal.com' && q.status === 'published',
+      ),
+    )
+    assert.ok(
+      state.queue.some(
+        (q) =>
+          q.canonical_url === 'https://github.com/wrong-nebula/sculta' &&
+          q.status === 'published' &&
+          q.aliases.includes('https://github.com/wrong-nebula/forma'),
+      ),
+    )
   })
 
   it('does not guess a processed-through timestamp in the bootstrap stream', () => {

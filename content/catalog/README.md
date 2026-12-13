@@ -34,7 +34,7 @@ Older tables:
 | 1 | Platform & everyday tools | [01-platform-tools](01-platform-tools/README.md) | Windows classics · window management / launchers · screenshot & sync · editors & terminals · mobile · **mobile utilities (network/field)** · web tools · **desktop GUI frameworks** · **embeddable JS runtimes** · **agent browsers** · **headless engines / HTML toolkits / CDP controllers** · **developer toolchains** · **agent-to-user UI protocol** |
 | 2 | Awesome lists & GitHub accounts | [02-awesome-github](02-awesome-github/README.md) | Discussion queue · sidecar lists · **DSH plugin lists** · company orgs · personal accounts (almost no “paid products” here) |
 | 3 | Electronics / embedded / radio | [03-electronics-radio](03-electronics-radio/README.md) | Boards · EDA/FPGA · keyboard firmware · SDR software · over-the-air signals · **board recovery** |
-| 4 | Fabrication | [04-fabrication](04-fabrication/README.md) | Slicers · printer firmware · CAD · CNC · plotters |
+| 4 | Fabrication | [04-fabrication](04-fabrication/README.md) | Slicers · printer firmware · CAD · CNC · plotters · **headless 3D / agent mesh** |
 | 5 | Games | [05-games](05-games/README.md) | Engines · open-source games · launchers & emulators · browser-game directories · stores |
 | 6 | Audio / image / text | [06-media](06-media/README.md) | Synthesis · notation · DAW · RAW · typesetting · fonts · **image/text → 3D** · **AI music** · **AI image gen** |
 | 7 | Observation & space | [07-observation](07-observation/README.md) | Sky charts · mounts · GIS · maps · chess |

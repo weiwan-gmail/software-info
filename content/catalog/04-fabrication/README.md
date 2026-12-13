@@ -1,6 +1,6 @@
 # 4. Fabrication
 
-Detail table: [oshw-and-print.md](../../oshw-and-print.md). The homework is slicers, firmware, and toolpaths, not another STL. Generative image/text → 3D assets are in [06-media](../06-media/README.md) §6.7.
+Detail table: [oshw-and-print.md](../../oshw-and-print.md). The homework is slicers, firmware, and toolpaths, not another STL. Generative image/text → 3D assets are in [06-media](../06-media/README.md) §6.7. Headless polyhedral / mesh modeling for agents is [§4.7](#_4-7-headless-3d-polyhedral-modeling-for-agents-harvest-2026-12-13).
 
 ## 4.1 Lists and model sites
 
@@ -10,7 +10,7 @@ Model sites (directories, not repos): Printables, Thingiverse, MakerWorld. Recor
 
 ## 4.2 CAD
 
-**Open source:** OpenSCAD 10,048 · FreeCAD 33,136
+**Open source:** OpenSCAD 10,048 · FreeCAD 33,136. Headless agent mesh / polyhedral modeling: [§4.7](#_4-7-headless-3d-polyhedral-modeling-for-agents-harvest-2026-12-13) (Sculta). Not a second OpenSCAD/FreeCAD row.
 
 **Free closed-source**
 
@@ -50,3 +50,15 @@ Model sites (directories, not repos): Printables, Thingiverse, MakerWorld. Recor
 **Open source:** vpype 936 · EggBot software 316
 
 **Paid:** [AxiDraw](https://www.evilmadscientist.com/axidraw/) (Evil Mad Scientist) hardware buyout.
+
+## 4.7 Headless 3D / polyhedral modeling for agents (harvest 2026-12-13)
+
+Stars as of 2026-12-13 GitHub API. This is **mesh / B-rep modeling from a CLI and MCP server**, not GUI CAD in [§4.2](#_4-2-cad) and not image/text → 3D in [06-media](../06-media/README.md) §6.7. Frozen [11-lang-compare](../11-lang-compare/README.md) not expanded. Do not install this program from this harvest. Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1.
+
+**Open source**
+
+| Repo | star (2026-12-13) | License | Notes |
+|---|---:|---|---|
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) · npm [`sculta-3d`](https://www.npmjs.com/package/sculta-3d) · former [wrong-nebula/forma](https://github.com/wrong-nebula/forma) (redirects here) | 22,007 | GPL-3.0-or-later (`Cargo.toml` / README; GitHub license API reports GPL-3.0) | **Sculta** (formerly **Forma**). Pure-**Rust** headless polyhedral modeling engine for AI agents: CLI, MCP server, npm/WASM package `sculta-3d`. Official surfaces in this reading are headless — **no GUI**. GitHub description: independent alternative to headless Blender. README hero alt text says “Pure-Rust Rewrite of Headless Blender for AI Agents”; it is **not** a Blender rewrite, fork, or wrapper. It replaces **part** of the headless Blender / `bpy` mesh-modeling workflow for agents. `.blend` is **export-only**, via a local Blender executable that imports Sculta's `.glb` and saves `.blend`. Sculta does **not** read existing `.blend` files. Docs hand off rigging, animation, sculpting, texture painting, and path-traced rendering to Blender or companion tools. [Issue #362](https://github.com/wrong-nebula/sculta/issues/362) proposes relicensing to **MIT OR Apache-2.0** and is still **open** (2026-12-13). README speed, size, memory, and token comparisons are the **authors' own benchmarks**, not independently reproduced here. Relatively new (repo created 2026-12-02). Learnable slice: a compact agent-facing mesh kernel (pipe language + MCP), not a Blender substitute and not OpenSCAD |
+
+**Free closed-source / paid:** none recorded. Do not invent prices.

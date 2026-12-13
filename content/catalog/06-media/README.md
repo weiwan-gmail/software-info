@@ -76,7 +76,7 @@ TonalEnergy on phones is a paid tuner/metronome, closed-source DSP.
 
 ## 6.7 Image / text → 3D
 
-Harvest 2026-10-12. Input is one image or text; output is a usable 3D asset (mesh / Gaussian splat / explorable scene). Stars as of 2026-10-12 GitHub API. Do not invent prices. Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1.
+Harvest 2026-10-12. Input is one image or text; output is a usable 3D asset (mesh / Gaussian splat / explorable scene). Stars as of 2026-10-12 GitHub API. Do not invent prices. Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1. Headless polyhedral modeling for agents (not this generative class) is [04-fabrication](../04-fabrication/README.md) §4.7 (Sculta).
 
 **Open source**
 
