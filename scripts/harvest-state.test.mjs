@@ -46,7 +46,7 @@ describe('committed ledger', () => {
     assert.equal(state.streams.eight_family_rotation.pointer_basis, 'ledger_era_family_pass')
     assert.equal(state.streams.eight_family_rotation.last_completed_date, '2026-12-14')
     assert.equal(state.clocks.publication.content_commit_sha, '960254b3908ec6d853748825b8209c5f7d1e2507')
-    assert.match(state.clocks.publication.scope, /conversation catch-up catalog entries \(VMPal, Sculta\)/)
+    assert.match(state.clocks.publication.scope, /weekly harvest catalog entries \(StemDeck, qfdk\/qimen, DashBeam\)/)
     assert.equal(state.queue.filter((q) => q.status === 'published').length, 59)
     assert.equal(state.queue.filter((q) => q.status === 'skipped').length, 46)
     assert.equal(state.queue.filter((q) => q.status === 'pending').length, 0)
