@@ -93,6 +93,7 @@ Catalog draft for continuous harvest of phone utility apps in the network / hard
 | LocalSend | Android, iOS, desktop | Apache-2.0 | https://github.com/localsend/localsend | LAN P2P send without account |
 | ArrowLoop | Android, desktop, self-hosted | AGPL-3.0 | https://github.com/junkerderprovinz/arrowloop · https://junkerderprovinz.github.io/arrowloop/ · F-Droid `arrowloop.halleluja.design` | Two-way sync with a pre-run plan and last-agreed-state brakes; rclone backends. Distinct from Syncthing. **Early-stage** (47 star, 2026-11-22). Original draft 2026-11-16 |
 | OpenMTP | macOS↔Android MTP | MIT | https://github.com/ganeshrvel/openmtp | Desktop-side USB/MTP (not on-phone) |
+| DashBeam | Android, desktop, CLI, browser receiver | AGPL-3.0 | https://github.com/tonyantony300/dashbeam · https://dashbeam.net | P2P send beyond the LAN: mDNS nearby discovery, pairing codes, one-time ticket/QR; optional self-hosted relay. No iOS build listed (added 2026-12-14) |
 
 ### 2.5 VPN / mesh / tunnel / VPN-share — **Mixed**
 

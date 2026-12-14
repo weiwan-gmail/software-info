@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 68,
-  "updated_at_utc": "2026-12-13T12:46:10.816Z",
+  "generation": 69,
+  "updated_at_utc": "2026-12-14T00:50:50.139Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -31,17 +31,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-13T12:50:00.000Z",
+        "run_start_utc": "2026-12-14T00:50:50.139Z",
         "pages_complete": false,
-        "extracted_count": 2,
-        "accounted_count": 0,
+        "extracted_count": 1,
+        "accounted_count": 1,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-13T12:50:00.000Z"
+        "to_utc": "2026-12-14T00:50:50.139Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-13: explicit request to catalog VMPal and Sculta (formerly Forma). Both published. Not a record-by-record bootstrap of the full transcript. processed_through_utc stays null; bootstrap_needed remains true."
+      "note": "2026-12-14 weekly harvest: user-facing Researcher history paged from transcript start through the run cutoff; VMPal and Sculta already published 2026-12-13; added StemDeck (discussed 2026-10-02). Assistant replies were not re-read record by record, so processed_through_utc stays null and bootstrap_needed remains true."
     },
     "eight_family_rotation": {
       "kind": "source_rotation",
@@ -51,28 +51,28 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-07T01:02:09.138Z",
+        "run_start_utc": "2026-12-14T00:50:50.139Z",
         "pages_complete": false,
-        "extracted_count": 7,
-        "accounted_count": 0,
+        "extracted_count": 5,
+        "accounted_count": 5,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-07T01:02:09.138Z"
+        "to_utc": "2026-12-14T00:50:50.139Z"
       },
       "last_complete_run": null,
       "family_count": 8,
-      "last_completed_family": 7,
-      "next_family": 8,
-      "last_completed_date": "2026-12-07",
+      "last_completed_family": 8,
+      "next_family": 1,
+      "last_completed_date": "2026-12-14",
       "last_completed_timezone": "Asia/Shanghai",
-      "reported_last_run_local": "2026-12-07 08:52 Asia/Shanghai",
-      "reported_last_run_utc": "2026-12-07T01:02:09.138Z",
+      "reported_last_run_local": "2026-12-14 08:50 Asia/Shanghai",
+      "reported_last_run_utc": "2026-12-14T00:50:50.139Z",
       "pointer_basis": "ledger_era_family_pass",
       "evidence": {
         "kind": "ledger_era_family_pass",
-        "summary": "Family 7 pass 2026-12-07 Asia/Shanghai: Incremental Game Jam pages, itch.io browser/prototype listings, Flashpoint curator-tool docs, and FOSDEM 2026 Gaming/Embedded talks. Published Galaxy (galaxy.click). Skipped jamshell (below bar), HABBengine/Sanctuary (no established public source), Fluorite (source not released), Litecanvas and IncrementalDB (operator_skip, yield cap). itch.io and Flashpoint were sampled, not exhaustively paginated, so processed_through_utc stays null.",
-        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 · source 8 are older than the 2026-11-16 family-4, 2026-11-23 family-5, 2026-11-30 family-6, and 2026-12-07 family-7 completions and must not overwrite the pointer."
+        "summary": "Family 8 pass 2026-12-14 Asia/Shanghai: GitHub searches for Da Liu Ren, Qi Men Dun Jia, Mei Hua, Liu Yao, Taiyi and Zi Wei charting repositories plus kentang2017 charting packages. Published qfdk/qimen. Skipped kinliuren and kintaiyi (optional AI-analysis layer), kinqimen (no license file), mingpan (later candidate, yield cap). Searches were sampled, not exhaustively paginated, so processed_through_utc stays null.",
+        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 · source 8 are older than the ledger-era family completions and must not overwrite the pointer."
       },
       "families": [
         {
@@ -108,7 +108,7 @@
           "label": "source 8 (heading unnamed; 2026-10-19 catalog rows)"
         }
       ],
-      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 7 on 2026-12-07), not max heading number in the synced catalog. processed_through_utc stays null because itch.io/Flashpoint were not exhaustively paginated."
+      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 8 on 2026-12-14 Asia/Shanghai), not max heading number in the synced catalog. processed_through_utc stays null because family searches were sampled, not exhaustively paginated."
     },
     "weekly_exploratory": {
       "kind": "exploratory_sources",
@@ -118,17 +118,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-07T01:02:09.138Z",
+        "run_start_utc": "2026-12-14T00:50:50.139Z",
         "pages_complete": false,
         "extracted_count": 3,
-        "accounted_count": 0,
+        "accounted_count": 3,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-07T01:02:09.138Z"
+        "to_utc": "2026-12-14T00:50:50.139Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-07 first pass: Terminal Trove https://terminaltrove.com/new/ and https://terminaltrove.com/sdrtop/ (English terminal-tool curator). Published sdrtop. Identified adbtop and termtastic (operator_skip, yield cap). Well-known CLI shortlist tools were not treated as harvest targets. Source is a productive candidate for later supplementary rotation. No coverage watermark."
+      "note": "2026-12-14 first pass: Flathub recently added apps API https://flathub.org/api/v2/collection/recently-added (package new-entry feed), plus a glance at It's FOSS News https://itsfoss.com/news/. Published DashBeam. Skipped Vino (components withheld during patent dispute) and Louper (below bar). Flathub feed is a productive candidate for later supplementary rotation. No coverage watermark."
     },
     "mobile_utility": {
       "kind": "mobile_utility_pass",
@@ -138,17 +138,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-07T01:02:09.138Z",
+        "run_start_utc": "2026-12-14T00:50:50.139Z",
         "pages_complete": false,
-        "extracted_count": 7,
-        "accounted_count": 0,
+        "extracted_count": 5,
+        "accounted_count": 5,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-07T01:02:09.138Z"
+        "to_utc": "2026-12-14T00:50:50.139Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-07 short pass: F-Droid TWIF 2026-12-01 (week 49) plus android-foss commits since 2026-11-30. Published Shizako. Skipped CarbonPanel, Rakkyo, Unbar, and YALA (below bar). Skipped XFiles and Clipy (operator_skip, yield cap). No mobile coverage watermark."
+      "note": "2026-12-14 short pass: F-Droid repo index apps added since 2026-12-02 (no TWIF newer than week 49 / 2026-12-01 in the feed) plus offa/android-foss additions since 2026-12-06. No new mobile row. Skipped ViBRo Navigator, PeakPing, Miroir, DevToys Android and Lightweight-SRT (below bar). No mobile coverage watermark."
     }
   },
   "queue": [
@@ -1408,6 +1408,193 @@
       "verification_date_utc": "2026-12-13",
       "content_commit_sha": null,
       "notes": "Pure-Rust headless polyhedral modeling for agents; formerly Forma; GPL-3.0-or-later; issue 362 relicensing still open; 22007 star 2026-12-13"
+    },
+    {
+      "canonical_url": "https://github.com/stemdeckapp/stemdeck",
+      "aliases": [
+        "https://stemdeck.app"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": "2026-12-14",
+      "content_commit_sha": null,
+      "notes": "A: local Demucs stem-separation and practice studio; AGPL-3.0-only; 4803 star 2026-12-14"
+    },
+    {
+      "canonical_url": "https://github.com/qfdk/qimen",
+      "aliases": [
+        "https://qm.qfdk.me"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": "2026-12-14",
+      "content_commit_sha": null,
+      "notes": "B family 8: Node.js rotating-plate Qi Men Dun Jia chart; MIT LICENSE file (package.json ISC); 215 star 2026-12-14"
+    },
+    {
+      "canonical_url": "https://github.com/kentang2017/kinliuren",
+      "aliases": [
+        "https://pypi.org/project/kinliuren"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "MIT 120 star; Streamlit app adds optional Cerebras/OpenAI analysis; left aside this week"
+    },
+    {
+      "canonical_url": "https://github.com/kentang2017/kintaiyi",
+      "aliases": [
+        "https://pypi.org/project/kintaiyi"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "MIT 71 star; ships system_prompts.json; left aside this week"
+    },
+    {
+      "canonical_url": "https://github.com/kentang2017/kinqimen",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "198 star; no license file found"
+    },
+    {
+      "canonical_url": "https://github.com/chesterrar/mingpan",
+      "aliases": [
+        "https://mingpan.bzwai.com"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "Apache-2.0 144 star deterministic MCP chart engine; kept as later candidate, yield cap"
+    },
+    {
+      "canonical_url": "https://github.com/tonyantony300/dashbeam",
+      "aliases": [
+        "https://dashbeam.net",
+        "https://flathub.org/apps/net.dashbeam.dashbeam"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": "2026-12-14",
+      "content_commit_sha": null,
+      "notes": "C: Flathub recently-added feed first pass; P2P file transfer; AGPL-3.0; 10490 star 2026-12-14"
+    },
+    {
+      "canonical_url": "https://github.com/fireburn/vino",
+      "aliases": [
+        "https://vino.fireburn.co.uk"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "It's FOSS News; 189 star; README says picture-encoding components withheld during patent dispute and version not tried on a dock"
+    },
+    {
+      "canonical_url": "https://github.com/ryonakano/louper",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "12 star; Flathub recently added"
+    },
+    {
+      "canonical_url": "https://github.com/damianofalcioni/vibro-navigator",
+      "aliases": [
+        "https://f-droid.org/packages/vibro.navigator.foss"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "3 star; F-Droid added 2026-12-13"
+    },
+    {
+      "canonical_url": "https://github.com/mbootsman/peakping",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "4 star; F-Droid added 2026-12-04"
+    },
+    {
+      "canonical_url": "https://github.com/p6g9yhk6/miroir",
+      "aliases": [
+        "https://f-droid.org/packages/com.miroir"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "26 star; F-Droid added 2026-12-07"
+    },
+    {
+      "canonical_url": "https://github.com/cir0cuit/devtoys-android",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "33 star; F-Droid added 2026-12-04"
+    },
+    {
+      "canonical_url": "https://github.com/gfddmw/lightweight-srt",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-14T00:50:50.139Z",
+      "accounted_at_utc": "2026-12-14T00:50:50.139Z",
+      "verification_date_utc": null,
+      "content_commit_sha": null,
+      "notes": "4 star; android-foss addition 2026-12-13; sign-language translator, not a network utility"
     }
   ],
   "notes": [
@@ -1417,6 +1604,7 @@
     "2026-11-23 weekly harvest: conversation catch-up published A2UI, Yobiru, Dock; family 5 published LxBox and advanced last_completed_family 5 -> next 6; exploratory selfh.st weekly first pass yield 0; conversation/exploratory/mobile watermarks stay unset.",
     "2026-11-30 weekly harvest: conversation catch-up published WebRTC Network Limiter; family 6 published QuadRF and advanced last_completed_family 6 -> next 7; exploratory console.dev published Voiden; mobile TWIF 48 yield 0 published; conversation/exploratory/mobile/eight-family watermarks stay unset.",
     "2026-12-07 weekly harvest: conversation catch-up found no new product (RPC-location question only); family 7 published Galaxy and advanced last_completed_family 7 -> next 8; exploratory Terminal Trove published sdrtop; mobile TWIF 49 published Shizako; conversation/exploratory/mobile/eight-family watermarks stay unset.",
-    "2026-12-13 conversation catch-up: published VMPal and Sculta on an explicit catalog request. Not a completed transcript scan; conversation/exploratory/mobile/eight-family watermarks stay unset. Family pointer remains 7 completed / next 8."
+    "2026-12-13 conversation catch-up: published VMPal and Sculta on an explicit catalog request. Not a completed transcript scan; conversation/exploratory/mobile/eight-family watermarks stay unset. Family pointer remains 7 completed / next 8.",
+    "2026-12-14 weekly harvest: conversation catch-up published StemDeck; family 8 published qfdk/qimen and advanced last_completed_family 8 -> next 1; exploratory Flathub recently-added feed published DashBeam; mobile pass published nothing (below-bar finds only). conversation/exploratory/mobile/eight-family watermarks stay unset."
   ]
 }

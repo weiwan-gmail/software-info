@@ -128,6 +128,7 @@ Harvest 2026-10-19. Stars as of 2026-10-19 GitHub API. Code license and weight l
 | [spotify/basic-pitch](https://github.com/spotify/basic-pitch) | 5,933 | Apache-2.0 | audio → MIDI |
 | [magenta/mt3](https://github.com/magenta/mt3) | 1,767 | Apache-2.0 | multi-track transcription |
 | [facebookresearch/demucs](https://github.com/facebookresearch/demucs) | 10,392 | MIT | stem split |
+| [stemdeckapp/stemdeck](https://github.com/stemdeckapp/stemdeck) · [stemdeck.app](https://stemdeck.app) | 4,803 (2026-12-14) | AGPL-3.0-only (bundled models keep their own licenses) | local stem-separation and practice studio built on Demucs `htdemucs_6s`; conversation catch-up harvest 2026-12-14. Practice mixer (mute/solo, 0.50x–0.99x slow-down without pitch change, loop, key change, click), optional per-stem MIDI export. Not a notation/OMR tool and no chord detection (README). Windows, Linux, macOS (Apple silicon and Intel), Docker/Unraid; phone reaches the library over LAN via QR |
 | [NoizAI/YuE2-Turbo](https://github.com/NoizAI/YuE2-Turbo) | 98 | Apache-2.0 | YuE2 concurrent inference |
 | [Blizaine/Maestro](https://github.com/Blizaine/Maestro) | 770 | NOASSERTION | local AI AV studio |
 | [Mozer/YuE-extend](https://github.com/Mozer/YuE-extend) | 71 | Apache-2.0 | YuE v1 continuation |

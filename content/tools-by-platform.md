@@ -758,6 +758,50 @@ Explicit request to catalog two products. Official docs rechecked 2026-12-13. Th
 - Learnable slice: pure-Rust headless polyhedral modeling for agents (CLI, MCP, WASM), not a Blender rewrite/fork/wrapper and not OpenSCAD. `.blend` is export-only through a local Blender that imports `.glb`; Sculta does not read existing `.blend` files. README speed/size/memory/token tables are the authors' own benchmarks, not reproduced here. Product row: [04-fabrication](/catalog/04-fabrication/README) §4.7
 
 
+### 2026-12-14 · conversation catch-up
+
+Accessible Researcher user-facing history was paged from the start of the transcript through this run's cutoff, and the earlier bootstrap candidate list was rechecked against the current catalog by official URL. VMPal and Sculta were already published on 2026-12-13. One older discussed product was still missing and is added below. Assistant replies were not re-read record by record, so this is **not** a complete record-by-record bootstrap and the conversation catch-up watermark stays null. Official docs rechecked 2026-12-14. Frozen domain 11 not expanded. Do not install these programs from this harvest.
+
+- Name: StemDeck
+- Platform: Windows, Linux, macOS (Apple silicon and Intel), Docker / Unraid; a phone can open the library and mixer over the local network
+- Site or repo: https://github.com/stemdeckapp/stemdeck · https://stemdeck.app
+- Paid: free open source (AGPL-3.0-only). Bundled models and tools (Demucs, FFmpeg, and others) keep their own licenses
+- Source: conversation catch-up (discussed 2026-10-02 as a stem-separation and practice tool); 4,803 star on 2026-12-14
+- Date: 2026-12-14
+- Learnable slice: a local practice studio around Demucs `htdemucs_6s` separation (up to six stems): mute/solo mixer, slow-down to 0.50x without pitch change, loop, key change, click track, and optional per-stem MIDI export through YourMT3+, Basic Pitch, or a piano transcription model. Not an optical notation tool, and the README lists no chord detection. Separation quality and speed are not measured here. Product row: [06-media](/catalog/06-media/README) §6.8
+
+Left unqueued as comparisons rather than catalog requests: REDox (a .NET JSON engine discussed for cross-language interop) and easy-novnc (an archived portable noVNC base discussed for a fork).
+
+### 2026-12-14 · source 8 (digitized 术数 texts / non-LLM charting repositories)
+
+Family **8** ledger-era pass. GitHub searches for 大六壬, 奇门遁甲, 梅花易数, 六爻, 太乙 and 紫微斗数 charting repositories were reviewed, together with the kentang2017 charting packages beside the already-cataloged ichingshifa. After this pass `last_completed_family` is 8 and `next_family` wraps to 1. The eight-family processed-through watermark stays null (searches were sampled, not exhaustively paginated). Official URLs rechecked 2026-12-14.
+
+- Name: qimen (qfdk)
+- Platform: Node.js web app (Express + EJS; Docker supported); live demo at qm.qfdk.me
+- Site or repo: https://github.com/qfdk/qimen · https://qm.qfdk.me
+- Paid: free open source (MIT LICENSE file; package.json declares ISC)
+- Source: family 8 GitHub search for 奇门遁甲排盘; 215 star on 2026-12-14
+- Date: 2026-12-14
+- Learnable slice: rotating-plate (转盘) Qi Men Dun Jia hour chart laid out as the nine palaces — earth plate, heaven plate, eight doors, nine stars, eight spirits, hidden stems — with the calendar from `lunar-javascript`. The repository has node:test checks against a reference chart and no LLM component. Chart correctness for other schools (for example 拆补 vs 置闰) is not evaluated here. Product row: [08-divination](/catalog/08-divination/README) §8.2 and [divination.md](/divination)
+
+Reviewed, not published: kentang2017/kinliuren (MIT, 120 star; the Da Liu Ren library computes charts, but its Streamlit app adds optional Cerebras/OpenAI analysis) and kentang2017/kintaiyi (MIT, 71 star; ships `system_prompts.json`), both left aside this week because of the AI-analysis layer; kentang2017/kinqimen (198 star; no license file found); ChesterRa/mingpan (Apache-2.0, 144 star; deterministic MCP chart engine, kept as a later candidate); Brhiza/mingyu and hhszzzz/taibu (chart engines bundled with AI prompt / agent layers). LLM skill packs and AI fortune wrappers were skipped by the family rule.
+
+### 2026-12-14 · exploratory source + mobile sweep
+
+Exploratory source (does not replace family 8): first bounded pass on the [Flathub recently added apps API](https://flathub.org/api/v2/collection/recently-added) (package new-entry feed). Also glanced at [It's FOSS News](https://itsfoss.com/news/). The Flathub feed is a productive candidate for later supplementary rotation, with no coverage watermark.
+
+- Name: DashBeam
+- Platform: Windows, macOS, Linux, Android, CLI, and a browser receiver (app.dashbeam.net; README: limited throughput). No iOS build listed
+- Site or repo: https://github.com/tonyantony300/dashbeam · https://dashbeam.net · Flathub `net.dashbeam.DashBeam`
+- Paid: free open source (AGPL-3.0). README says DashBeam stays free and open source and that an optional paid "DashBeam Pro" is coming; no price
+- Source: Flathub recently added, 2026-12-11; 10,490 star on 2026-12-14
+- Date: 2026-12-14
+- Learnable slice: peer-to-peer file transfer that is not limited to one LAN — mDNS nearby discovery and pairing, remote pairing codes, and one-time tickets / links / QR codes that a receiver can open in a browser. README claims TLS 1.3 end-to-end encryption, BLAKE3 verification, resumable transfers, and optional self-hosted relays. Its throughput table is the project's own report, not measured here. Distinct from LocalSend (LAN) and Syncthing (continuous sync). Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.3; mobile row: [mobile-utility-tools.md](/mobile-utility-tools) §2.4
+
+Reviewed from It's FOSS News, not published: Vino (FireBurn/Vino, 189 star; GPL-2.0 Rust DisplayLink DL3 driver whose README says the picture-encoding components are withheld during a patent dispute, and that this version has not been tried on a dock). Other Flathub additions checked were below the star bar (Louper, 12 star) or outside this catalog's harvest targets.
+
+Short mobile-utility pass: F-Droid repository index apps added since 2026-12-02 (no TWIF newer than week 49, 2026-12-01, was in the F-Droid feed) plus [offa/android-foss](https://github.com/offa/android-foss) additions since 2026-12-06. No new mobile row this week. Skipped as below the star bar: ViBRo Navigator (offline vibration-guided BRouter navigation; 3 star; README says the project is entirely AI-created), PeakPing GPS altimeter (4 star), Miroir (Android screen to browser on Wi-Fi; 26 star), DevToys Android (33 star), and Lightweight-SRT (4 star). No mobile coverage watermark.
+
 ---
 
 ## 9. Other classes (seeds)

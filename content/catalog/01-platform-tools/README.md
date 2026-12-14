@@ -52,6 +52,8 @@ Detail tables: [learnable-desktop.md](../../learnable-desktop.md) · [learnable-
 | [syncthing/syncthing](https://github.com/syncthing/syncthing) | 88,114 | MPL-2.0 |
 | [immich-app/immich](https://github.com/immich-app/immich) | 112,940 | AGPL-3.0 |
 
+Harvest 2026-12-14 (exploratory source: Flathub recently-added feed): [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) · [dashbeam.net](https://dashbeam.net) 10,490 (2026-12-14) AGPL-3.0 — DashBeam, peer-to-peer file transfer for Windows, macOS, Linux, Android, a CLI, and a browser receiver at app.dashbeam.net (README says the web path has limited throughput). Nearby discovery uses mDNS; remote sends use pairing codes or one-time tickets/links/QR; README claims TLS 1.3 end-to-end encryption, BLAKE3 verification, resume, and optional self-hosted relays. No iOS build is listed. Throughput figures in the README are the project's own reports, not measured here. A paid "DashBeam Pro" is announced as coming; no price. Distinct from LocalSend (LAN) and Syncthing (continuous sync).
+
 **Free closed-source / paid**
 
 | Name | Site | Form | Open-source counterpart |
