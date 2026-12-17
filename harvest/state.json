@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 71,
-  "updated_at_utc": "2026-12-17T13:35:00.000Z",
+  "generation": 72,
+  "updated_at_utc": "2026-12-17T13:37:23.000Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -9,19 +9,17 @@
       "recorded_at_utc": "2026-12-13T12:46:10.816Z"
     },
     "publication": {
-      "content_commit_sha": "960254b3908ec6d853748825b8209c5f7d1e2507",
-      "pages_run_id": "49188574870",
-      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/49188574870",
+      "content_commit_sha": "f836ff678dbdd62cd3413187a8233ccb2f62fbb5",
+      "pages_run_id": "50065415438",
+      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/50065415438",
       "live_urls": [
-        "https://weiwan-gmail.github.io/software-info/catalog/06-media/README.html",
-        "https://weiwan-gmail.github.io/software-info/catalog/08-divination/README.html",
-        "https://weiwan-gmail.github.io/software-info/divination.html",
+        "https://weiwan-gmail.github.io/software-info/catalog/09-network/README.html",
         "https://weiwan-gmail.github.io/software-info/catalog/01-platform-tools/README.html",
-        "https://weiwan-gmail.github.io/software-info/mobile-utility-tools.html",
+        "https://weiwan-gmail.github.io/software-info/catalog/",
         "https://weiwan-gmail.github.io/software-info/tools-by-platform.html"
       ],
-      "verified_at_utc": "2026-12-14T01:05:48.000Z",
-      "scope": "2026-12-14 weekly harvest catalog entries (StemDeck, qfdk/qimen, DashBeam); not a complete transcript scan",
+      "verified_at_utc": "2026-12-17T13:37:23.000Z",
+      "scope": "2026-12-17 conversation catch-up catalog entries (MIO, TailRemote, WinFsp, Dokany, Freefall, Skydive, Cua, agent-desktop, Windows-MCP, UFO, Terminator); not a complete transcript scan",
       "note": "Points at a verified content SHA, not at a later harvest/state-only commit."
     }
   },
@@ -75,7 +73,7 @@
       "evidence": {
         "kind": "ledger_era_family_pass",
         "summary": "Family 8 pass 2026-12-14 Asia/Shanghai: GitHub searches for Da Liu Ren, Qi Men Dun Jia, Mei Hua, Liu Yao, Taiyi and Zi Wei charting repositories plus kentang2017 charting packages. Published qfdk/qimen. Skipped kinliuren and kintaiyi (optional AI-analysis layer), kinqimen (no license file), mingpan (later candidate, yield cap). Searches were sampled, not exhaustively paginated, so processed_through_utc stays null.",
-        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 · source 8 are older than the ledger-era family completions and must not overwrite the pointer."
+        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 \u00b7 source 8 are older than the ledger-era family completions and must not overwrite the pointer."
       },
       "families": [
         {
@@ -92,7 +90,7 @@
         },
         {
           "id": 4,
-          "label": "regional / non-English curation + F-Droid (2026-11-16 pass: 窓の杜 + TWIF46)"
+          "label": "regional / non-English curation + F-Droid (2026-11-16 pass: \u7a93\u306e\u675c + TWIF46)"
         },
         {
           "id": 5,
