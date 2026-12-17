@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 70,
-  "updated_at_utc": "2026-12-14T01:05:48.000Z",
+  "generation": 71,
+  "updated_at_utc": "2026-12-17T13:35:00.000Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -34,17 +34,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-14T00:50:50.139Z",
+        "run_start_utc": "2026-12-17T13:35:00.000Z",
         "pages_complete": false,
-        "extracted_count": 1,
-        "accounted_count": 1,
+        "extracted_count": 13,
+        "accounted_count": 13,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-14T00:50:50.139Z"
+        "to_utc": "2026-12-17T13:35:00.000Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-14 weekly harvest: user-facing Researcher history paged from transcript start through the run cutoff; VMPal and Sculta already published 2026-12-13; added StemDeck (discussed 2026-10-02). Assistant replies were not re-read record by record, so processed_through_utc stays null and bootstrap_needed remains true."
+      "note": "2026-12-17: explicit request to research orgmio/mio and register recently discussed tools missing from the catalog (WinFsp, Dokany, TailRemote, Freefall, Skydive, and high-star desktop computer-use repos). Published 11; skipped 2 below_bar prototypes (thisnick/agent-rdp, kortix-ai/agent-computer-use). Not a record-by-record bootstrap of the full transcript. processed_through_utc stays null; bootstrap_needed remains true."
     },
     "eight_family_rotation": {
       "kind": "source_rotation",
@@ -1598,6 +1598,180 @@
       "verification_date_utc": null,
       "content_commit_sha": null,
       "notes": "4 star; android-foss addition 2026-12-13; sign-language translator, not a network utility"
+    },
+    {
+      "canonical_url": "https://github.com/orgmio/mio",
+      "aliases": [],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: explicit request; TLS-camouflaged Go proxy protocol; AGPL-3.0-or-later; 28 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://github.com/lewisorton/tailremote",
+      "aliases": [
+        "https://tailremote.com"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: browser WebRTC remote desktop; AGPL-3.0; 9637 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://github.com/winfsp/winfsp",
+      "aliases": [
+        "https://winfsp.dev"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: Windows user-mode FS proxy; GPLv3+FLOSS exception; 9140 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://github.com/dokan-dev/dokany",
+      "aliases": [
+        "https://dokan-dev.github.io"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: Dokany user-mode Windows FS; LGPL/MIT; 5999 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://github.com/walidboulanouar/freefall",
+      "aliases": [
+        "https://freefall.run"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: open Skydive alternative; MIT; 23318 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://openai.com/index/meet-skydive",
+      "aliases": [
+        "https://learn.chatgpt.com/docs/features/skydive"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: ChatGPT Skydive computer-use (Pro/Business Premium; macOS 26+); closed-source"
+    },
+    {
+      "canonical_url": "https://github.com/trycua/cua",
+      "aliases": [
+        "https://cua.ai"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: open computer-use stack; MIT; 36179 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://github.com/vercel-labs/agent-desktop",
+      "aliases": [
+        "https://agent-browser.dev/desktop"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: desktop computer-use CLI; Apache-2.0; 29186 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://github.com/cursortouch/windows-mcp",
+      "aliases": [],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: Windows UIA MCP server; MIT; 13021 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://github.com/microsoft/ufo",
+      "aliases": [
+        "https://microsoft.github.io/UFO"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: UFO3 Windows agent galaxy; MIT; 10254 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://github.com/mediar-ai/terminator",
+      "aliases": [
+        "https://t8r.tech"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "A: Windows computer-use / UIA; MIT; 1682 star 2026-12-17"
+    },
+    {
+      "canonical_url": "https://github.com/thisnick/agent-rdp",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "below bar; ~32-star RDP+UIA prototype discussed only as comparison"
+    },
+    {
+      "canonical_url": "https://github.com/kortix-ai/agent-computer-use",
+      "aliases": [],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-17T13:35:00.000Z",
+      "accounted_at_utc": "2026-12-17T13:35:00.000Z",
+      "verification_date_utc": "2026-12-17",
+      "content_commit_sha": null,
+      "notes": "below bar; ~69-star archived CDP-inject prototype; stop-maintained"
     }
   ],
   "notes": [

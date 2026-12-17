@@ -47,9 +47,27 @@ describe('committed ledger', () => {
     assert.equal(state.streams.eight_family_rotation.last_completed_date, '2026-12-14')
     assert.equal(state.clocks.publication.content_commit_sha, '960254b3908ec6d853748825b8209c5f7d1e2507')
     assert.match(state.clocks.publication.scope, /weekly harvest catalog entries \(StemDeck, qfdk\/qimen, DashBeam\)/)
-    assert.equal(state.queue.filter((q) => q.status === 'published').length, 59)
-    assert.equal(state.queue.filter((q) => q.status === 'skipped').length, 46)
+    assert.equal(state.queue.filter((q) => q.status === 'published').length, 70)
+    assert.equal(state.queue.filter((q) => q.status === 'skipped').length, 48)
     assert.equal(state.queue.filter((q) => q.status === 'pending').length, 0)
+    assert.ok(
+      state.queue.some(
+        (q) => q.canonical_url === 'https://github.com/orgmio/mio' && q.status === 'published',
+      ),
+    )
+    assert.ok(
+      state.queue.some(
+        (q) => q.canonical_url === 'https://openai.com/index/meet-skydive' && q.status === 'published',
+      ),
+    )
+    assert.ok(
+      state.queue.some(
+        (q) =>
+          q.canonical_url === 'https://github.com/thisnick/agent-rdp' &&
+          q.status === 'skipped' &&
+          q.skip_reason === 'below_bar',
+      ),
+    )
     assert.ok(
       state.queue.some(
         (q) => q.canonical_url === 'https://github.com/lightpanda-io/browser' && q.status === 'published',

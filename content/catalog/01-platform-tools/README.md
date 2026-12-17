@@ -230,3 +230,41 @@ Stars as of 2026-11-30 GitHub API. These are **desktop** API workspaces, not in-
 | [VoidenHQ/voiden](https://github.com/VoidenHQ/voiden) · [voiden.md](https://voiden.md) · [docs](https://docs.voiden.md/docs/getting-started-section/intro) | 1,910 | Apache-2.0 | **Voiden**: offline, Git-native API workspace (**Electron** / TypeScript). Official: requests, tests, notes, and docs live in plain-text `.void` files; no account and no required cloud sync. REST, GraphQL, gRPC, and WebSocket are installable plugins, not a claim that every protocol is equally complete. A headless [Voiden Runner](https://github.com/VoidenHQ/voiden) CLI can run those files in a terminal or CI. Distinct from Bruno, Insomnia, and Postman (already listed as desktop patterns in the mobile-utility HTTP section). Console.dev reviewed it on 2026-11-26 and noted the Electron tradeoff |
 
 **Free closed-source / paid:** none recorded. Official downloads are free. Do not invent prices.
+
+## 1.13 User-mode Windows filesystems (harvest 2026-12-17)
+
+Stars as of 2026-12-17 GitHub API. These ship a **signed kernel driver** plus user-mode libraries so apps can implement a virtual disk without writing their own driver. They are **not** remote-desktop tools ([09-network](../09-network/README.md) §9.2) and not FUSE-on-Linux. Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1.
+
+**Open source**
+
+| Repo / site | star (2026-12-17) | License | Notes |
+|---|---:|---|---|
+| [winfsp/winfsp](https://github.com/winfsp/winfsp) · [winfsp.dev](https://winfsp.dev) | 9,140 | GPLv3 + FLOSS exception; commercial licenses available | **WinFsp** (Windows File System Proxy). Native Windows FS API plus FUSE 2.8 / FUSE 3.2 compatibility layer; disk and network providers. README: Windows 7–11; x86 / x64 / ARM64. Known users include rclone, Cryptomator, SSHFS-Win, JuiceFS. Self-built .sys needs Microsoft attestation signing (or testsigning on a lab machine). Latest release **v2.2** / WinFsp 2026 (2026-11-19). Do not invent commercial prices |
+| [dokan-dev/dokany](https://github.com/dokan-dev/dokany) · [dokan-dev.github.io](https://dokan-dev.github.io) | 5,999 | Driver/libs/installer **LGPL**; control/samples **MIT** | **Dokany**, maintained Dokan fork. Callback-style user-mode FS API plus FUSE 2.7 wrapper. Released **v2.3.1.1000** (2025-09-29) still documents Windows 7 SP1–11; master README already describes unreleased **3.0** (Win10/11 64-bit, dokan3). Known users include Keybase, MemProcFS, MooseFS, cppcryptfs, encfs4win. Same signing reality for a self-built kernel driver. Distinct from WinFsp |
+
+**Free closed-source / paid:** WinFsp sells commercial licenses for proprietary products; amounts not recorded here. Dokany has no separate commercial SKU beyond LGPL obligations. Do not invent prices.
+
+
+## 1.14 Desktop computer-use agents (harvest 2026-12-17)
+
+Stars as of 2026-12-17 GitHub API. These drive the **whole desktop** (accessibility / UIA / screenshots / voice), not a browser-only agent in [§1.8](#18-agent-browsers-harvest-2026-11-22) or a CDP engine in [§1.9](#19-headless-engines-html-toolkits-and-cdp-controllers-harvest-2026-11-22). [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) stays in §1.9; **agent-desktop** below is the sibling desktop CLI. Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1. Do not install these from this harvest.
+
+**Open source**
+
+| Repo / site | star (2026-12-17) | License | Notes |
+|---|---:|---|---|
+| [trycua/cua](https://github.com/trycua/cua) · [cua.ai](https://cua.ai) | 36,179 | MIT | **Cua**: open-source computer-use drivers, cross-OS sandboxes, and benchmarks. Desktop accessibility tree and browser tools are separate planes; browser snapshots can combine Chrome CDP accessibility with layout metadata. HTTP endpoints listen on loopback |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) · [docs](https://agent-browser.dev/desktop) | 29,186 | Apache-2.0 | Cross-platform **computer-use CLI** (Rust) for AI agents over the system accessibility tree. launch --cdp opens a port for a newly started app so a separate tool such as agent-browser can attach; docs say it does not speak CDP itself and does not attach to already-open instances |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) · [freefall.run](https://freefall.run) | 23,318 | MIT | **Freefall**: open-source voice + screen computer-use agent positioned as an alternative to ChatGPT Skydive. Swift menu-bar client + Python backend; pluggable models (OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, Ollama/LM Studio/vLLM, or Codex CLI). Modes include Dry-run, Background, Drive, Guide, plus MCP. macOS 14+ Apple silicon (unsigned DMG); Windows MSI and Linux AppImage are unsigned previews. Repo created 2026-12-15; latest release **v0.3.0**. Community hands-on reports lag behind Skydive on latency/stability; no independent head-to-head benchmark |
+| [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 13,021 | MIT | MCP server for Windows computer use via **UI Automation**. Can expose an HTTP/SSE remote surface with auth and IP allowlists. README DOM Mode reads the UIA RootWebArea subtree — it is **not** Chrome CDP injection |
+| [microsoft/UFO](https://github.com/microsoft/UFO) · [docs](https://microsoft.github.io/UFO/) | 10,254 | MIT | **UFO³**: multi-device Windows agent galaxy over UIA / Win32 / WinCOM. WebSocket control plane. No Chrome CDP merge layer in the core docs reviewed here. Latest release **v3.0.10** (2026-09-22) |
+| [mediar-ai/terminator](https://github.com/mediar-ai/terminator) · [t8r.tech](https://t8r.tech/) | 1,682 | MIT | Playwright-style Windows computer use (Rust): desktop UIA tree + HTTP MCP; browser JS via a MV3 extension using chrome.debugger, kept as a **separate** channel from the desktop tree |
+
+**Free closed-source / paid**
+
+| Name | Site | Form | Notes |
+|---|---|---|---|
+| ChatGPT Skydive | [OpenAI announcement](https://openai.com/index/meet-skydive/) · [docs](https://learn.chatgpt.com/docs/features/skydive) | ChatGPT **Pro** / Business Premium feature (closed-source) | Built into the ChatGPT **macOS** app (requires **macOS 26+**). Streams live screen video + voice into GPT-6.1 Terra for computer control. Windows not shipped at catalog time. OpenAI states large speedups vs prior computer-use; weekly Skydive minute caps depend on the Pro tier and are not re-measured here. Moves the real cursor (user motion pauses it). Distinct from Freefall |
+
+Low-star desktop-DOM prototypes discussed in the same thread ([thisnick/agent-rdp](https://github.com/thisnick/agent-rdp), [kortix-ai/agent-computer-use](https://github.com/kortix-ai/agent-computer-use)) were **not** cataloged — below the star bar.
+

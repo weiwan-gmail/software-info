@@ -1,6 +1,6 @@
 # 9. Network & self-hosting
 
-Checked: 2026-10-02 PT (overlay comparison + mitmproxy addendum). Numa DNS addendum 2026-10-17 PT. Harvest 2026-10-19: hardware KVM, VMs/containers, SMS/webhook. VMPal addendum 2026-12-13. Older entries’ stars may still be the 2026-08-29 snapshot. Company-toy detail is in [awesome-and-orgs.md](../../awesome-and-orgs.md) section 4. Do not invent prices.
+Checked: 2026-10-02 PT (overlay comparison + mitmproxy addendum). Numa DNS addendum 2026-10-17 PT. Harvest 2026-10-19: hardware KVM, VMs/containers, SMS/webhook. VMPal addendum 2026-12-13. Conversation catch-up 2026-12-17: TailRemote (section 9.2) and MIO (section 9.14). Older entries’ stars may still be the 2026-08-29 snapshot. Company-toy detail is in [awesome-and-orgs.md](../../awesome-and-orgs.md) section 4. Do not invent prices.
 
 Also see the phone-side utility taxonomy: [mobile-utility-tools.md](../../mobile-utility-tools.md) (remote desktop, Wi‑Fi, FTP, VPN, HTTP, iperf, GPS, and adjacent). Stack notes for settings/binding: [ui-settings-binding-stacks.md](../../ui-settings-binding-stacks.md).
 
@@ -50,6 +50,8 @@ Also see the phone-side utility taxonomy: [mobile-utility-tools.md](../../mobile
 ## 9.2 Remote desktop
 
 **Open source:** RustDesk (you also have weiwan-gmail/rustdesk; use that repo’s stars) · [GlassHaven/Haven](https://github.com/GlassHaven/Haven) (AGPL-3.0; Android SSH/VNC/RDP/SPICE thin client; harvest 2026-10-12)
+
+Harvest 2026-12-17 (conversation catch-up): [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) · [tailremote.com](https://tailremote.com) 9,637 (2026-12-17) AGPL-3.0 — **TailRemote**, browser-controlled remote desktop with a ~0.5 MB native host (macOS Apple silicon 13+, Windows 10/11 x64, Omarchy/Hyprland x86_64). Host uses ScreenCaptureKit / Desktop Duplication / zwlr_screencopy plus hardware H.264/HEVC; media is WebRTC (DTLS/SRTP) over peer UDP with an in-tree C stack called TailRTC. Two network modes: Tailscale (tailscale serve, HTTPS on port 7443; Funnel refused) and LAN/VPN (default port 7444, token URL). README and issues state there is **no TURN relay** — reachability depends on Tailscale or an existing LAN/VPN (WireGuard, ZeroTier, Headscale, NetBird, and similar). Author benchmark posts claim higher delivered fps than RustDesk/Parsec/Moonlight on specific links; those are developer-run single trials, not independent measurements, and do not report end-to-end input latency. Distinct from RustDesk (ID + optional relay) and from Sunshine/Moonlight.
 
 **Free closed-source / paid:** TeamViewer personal free + commercial license · AnyDesk the same · Chrome Remote Desktop free closed-source.
 
@@ -396,3 +398,16 @@ This is a **WebRTC address-and-path policy**, not a general HTTP proxy and not a
 | WebRTC Network Limiter | [Chrome Web Store](https://chromewebstore.google.com/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia) (id `npeicpdbkakmehahjeeohfdhnlpdklia`) | Published by Google Ireland, Ltd. Official listing: configures how WebRTC traffic is routed in Chrome's privacy settings — which IP addresses and paths WebRTC may use. The listing warns this may affect audio, video, or real-time data performance. The most restrictive option (require WebRTC to use Chrome's configured proxy, which typically turns off non-proxied UDP) is **not** the default and must be enabled on the extension Options page. Chrome documents the same values on [`privacy.network.webRTCIPHandlingPolicy`](https://developer.chrome.com/docs/extensions/reference/api/privacy): `default`, `default_public_and_private_interfaces`, `default_public_interface_only`, `disable_non_proxied_udp`. The store listing says the extension will not collect or use your data. This catalog does **not** treat ordinary page-load slowness, login, or bot-challenge delays as a documented effect of the extension |
 
 **Open source / paid:** none recorded as a counterpart here. Third-party extensions that disable `RTCPeerConnection` itself are a different, more aggressive class than this official policy switch. Do not invent prices.
+
+## 9.14 Proxy protocol — MIO (harvest 2026-12-17)
+
+Stars as of 2026-12-17 GitHub API. **Early-stage** star count (28). Included because of an explicit request to catalog this protocol despite the usual low-star skip. This is a **proxy/tunnel protocol**, not a remote-desktop product and not an overlay VPN in [§9.1](#91-overlay-networks--tunnels). Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1. Do not install or run it from this harvest.
+
+**Open source**
+
+| Repo | star (2026-12-17) | License | Notes |
+|---|---:|---|---|
+| [orgmio/mio](https://github.com/orgmio/mio) | 28 | AGPL-3.0-or-later | **MIO**: Go client/server proxy. TCP path borrows a real site TLS 1.3 handshake (uTLS HelloGolang ClientHello; server forwards records to configured dest and only mio-authenticated peers switch to the proxy record layer). Auth binds X25519 key_share plus client/server randoms so a captured auth record cannot be replayed on another TCP connection; after auth, session keys use ephemeral X25519 and ML-KEM-768. Optional QUIC path (QUIC v1, ALPN h3) with automatic upgrade/fallback and Cubo congestion control; application TCP/UDP is multiplexed as proxy streams. Local client exposes SOCKS5. Share URI scheme mio://. Prebuilt binaries for Linux, macOS, and Windows on GitHub Releases (latest **v1.0.6**, 2026-12-17). README/docs show an example type mio sing-box outbound JSON; **upstream sing-box support was not verified** here. Related org repos (omio, qcsh, and others) are separate. Protocol version in the published spec uses KDF_VERSION "2" for 2.0.0 |
+
+**Free closed-source / paid:** none recorded. Do not invent prices.
+

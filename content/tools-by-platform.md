@@ -802,6 +802,102 @@ Reviewed from It's FOSS News, not published: Vino (FireBurn/Vino, 189 star; GPL-
 
 Short mobile-utility pass: F-Droid repository index apps added since 2026-12-02 (no TWIF newer than week 49, 2026-12-01, was in the F-Droid feed) plus [offa/android-foss](https://github.com/offa/android-foss) additions since 2026-12-06. No new mobile row this week. Skipped as below the star bar: ViBRo Navigator (offline vibration-guided BRouter navigation; 3 star; README says the project is entirely AI-created), PeakPing GPS altimeter (4 star), Miroir (Android screen to browser on Wi-Fi; 26 star), DevToys Android (33 star), and Lightweight-SRT (4 star). No mobile coverage watermark.
 
+
+### 2026-12-17 · conversation catch-up
+
+Explicit request to investigate orgmio/mio and to register recently discussed tools that were not yet in the catalog. Official URLs were rechecked against GitHub API / project docs on 2026-12-17. This is **not** a record-by-record transcript bootstrap; the conversation catch-up watermark stays null. Frozen domain 11 not expanded. Do not install these programs from this harvest.
+
+- Name: MIO
+- Platform: Go client/server binaries (Linux, macOS, Windows release assets); local SOCKS5 on the client
+- Site or repo: https://github.com/orgmio/mio
+- Paid: free open source (AGPL-3.0-or-later; README notes Cubo userland is AGPL while a Linux-kernel Cubo path would be GPL-2.0-only)
+- Source: conversation catch-up (explicit request 2026-12-17); 28 star on 2026-12-17 — early-stage; included by explicit request despite the usual low-star skip
+- Date: 2026-12-17
+- Learnable slice: TLS-camouflaged TCP proxy with handshake-bound auth, optional QUIC/H3 upgrade, and multiplexed streams — not a remote desktop. Product row: [09-network](/catalog/09-network/README) §9.14
+
+- Name: TailRemote
+- Platform: host on macOS Apple silicon 13+, Windows 10/11 x64, Omarchy; controller is any modern browser (Android controller-only)
+- Site or repo: https://github.com/LewisOrton/tailremote · https://tailremote.com
+- Paid: free open source (AGPL-3.0)
+- Source: conversation catch-up (discussed 2026-12-15 / 2026-12-17); 9,637 star on 2026-12-17
+- Date: 2026-12-17
+- Learnable slice: browser WebRTC remote desktop without a relay — depends on Tailscale or an existing LAN/VPN. Product row: [09-network](/catalog/09-network/README) §9.2
+
+- Name: WinFsp
+- Platform: Windows 7–11 (x86 / x64 / ARM64)
+- Site or repo: https://github.com/winfsp/winfsp · https://winfsp.dev
+- Paid: GPLv3 + FLOSS exception for qualifying open-source software; commercial licenses for proprietary products (amounts not recorded)
+- Source: conversation catch-up (discussed with Dokany 2026-12-14); 9,140 star on 2026-12-17
+- Date: 2026-12-17
+- Learnable slice: signed Windows user-mode filesystem proxy with FUSE 2.8/3.2 compatibility. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.13
+
+- Name: Dokany
+- Platform: Windows (released 2.x still lists Win7 SP1–11; unreleased 3.0 targets Win10/11 64-bit)
+- Site or repo: https://github.com/dokan-dev/dokany · https://dokan-dev.github.io
+- Paid: free open source (LGPL for driver/libs/installer; MIT for control/samples)
+- Source: conversation catch-up (discussed with WinFsp 2026-12-14); 5,999 star on 2026-12-17
+- Date: 2026-12-17
+- Learnable slice: Dokan-lineage user-mode Windows FS library with FUSE 2.7 wrapper. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.13
+
+- Name: Freefall
+- Platform: macOS 14+ Apple silicon (primary); Windows/Linux unsigned previews
+- Site or repo: https://github.com/walidboulanouar/freefall · https://freefall.run
+- Paid: free open source (MIT); bring your own model API keys / local models
+- Source: conversation catch-up (discussed 2026-12-17 vs Skydive); 23,318 star on 2026-12-17
+- Date: 2026-12-17
+- Learnable slice: open voice+screen computer-use agent with pluggable models — not ChatGPT Skydive. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.14
+
+- Name: ChatGPT Skydive
+- Platform: ChatGPT macOS app on macOS 26+; Windows not available at catalog time
+- Site or repo: https://openai.com/index/meet-skydive/ · https://learn.chatgpt.com/docs/features/skydive
+- Paid: closed-source ChatGPT Pro / Business Premium feature (tier minute caps on the OpenAI docs; amounts not re-measured here)
+- Source: conversation catch-up (discussed 2026-12-17); not a GitHub star product
+- Date: 2026-12-17
+- Learnable slice: vendor computer-use inside ChatGPT (live screen + voice). Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.14
+
+- Name: Cua
+- Platform: cross-OS computer-use sandboxes / drivers (see cua.ai)
+- Site or repo: https://github.com/trycua/cua · https://cua.ai
+- Paid: free open source (MIT); hosted offerings may exist — do not invent prices
+- Source: conversation catch-up (desktop DOM / computer-use survey 2026-12-17); 36,179 star on 2026-12-17
+- Date: 2026-12-17
+- Learnable slice: open computer-use stack with separate desktop and browser planes. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.14
+
+- Name: agent-desktop
+- Platform: cross-platform desktop CLI for agents
+- Site or repo: https://github.com/vercel-labs/agent-desktop · https://agent-browser.dev/desktop
+- Paid: free open source (Apache-2.0)
+- Source: conversation catch-up (desktop DOM / computer-use survey 2026-12-17); 29,186 star on 2026-12-17
+- Date: 2026-12-17
+- Learnable slice: accessibility-tree computer-use CLI; CDP hand-off is via a sibling tool, not in-process. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.14
+
+- Name: Windows-MCP
+- Platform: Windows (MCP server; optional remote HTTP/SSE)
+- Site or repo: https://github.com/CursorTouch/Windows-MCP
+- Paid: free open source (MIT)
+- Source: conversation catch-up (desktop DOM / computer-use survey 2026-12-17); 13,021 star on 2026-12-17
+- Date: 2026-12-17
+- Learnable slice: Windows UIA as MCP; DOM Mode is RootWebArea, not CDP. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.14
+
+- Name: UFO (UFO3)
+- Platform: Windows multi-device agents
+- Site or repo: https://github.com/microsoft/UFO · https://microsoft.github.io/UFO/
+- Paid: free open source (MIT)
+- Source: conversation catch-up (desktop DOM / computer-use survey 2026-12-17); 10,254 star on 2026-12-17
+- Date: 2026-12-17
+- Learnable slice: Microsoft UFO3 agent galaxy over UIA/Win32/WinCOM. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.14
+
+- Name: Terminator
+- Platform: Windows computer use (Rust)
+- Site or repo: https://github.com/mediar-ai/terminator · https://t8r.tech/
+- Paid: free open source (MIT)
+- Source: conversation catch-up (desktop DOM / computer-use survey 2026-12-17); 1,682 star on 2026-12-17
+- Date: 2026-12-17
+- Learnable slice: UIA desktop tree plus optional Chrome debugger extension as a separate browser channel. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.14
+
+Skipped as below the star bar (discussed only as low-star prototypes in the same thread): thisnick/agent-rdp (32 star) and kortix-ai/agent-computer-use (69 star, README marks stop-maintained).
+
+
 ---
 
 ## 9. Other classes (seeds)
