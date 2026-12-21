@@ -898,6 +898,49 @@ Explicit request to investigate orgmio/mio and to register recently discussed to
 Skipped as below the star bar (discussed only as low-star prototypes in the same thread): thisnick/agent-rdp (32 star) and kortix-ai/agent-computer-use (69 star, README marks stop-maintained).
 
 
+### 2026-12-21 · conversation catch-up
+
+Accessible Researcher history since the 2026-12-17 catch-up was checked for software Wei asked about. The earlier bootstrap candidate list is already accounted on the queue by official URL. One newly discussed product was missing and is added below. This is **not** a record-by-record transcript bootstrap; the conversation catch-up watermark stays null. Official docs rechecked 2026-12-21. Frozen domain 11 not expanded. Do not install these programs from this harvest.
+
+- Name: Argus (Ray-lea)
+- Platform: Windows 10 22H2+ and Windows 11, x64 and ARM64
+- Site or repo: https://github.com/Ray-lea/Argus · https://argustask.com
+- Paid: free open source (AGPL-3.0-or-later)
+- Source: conversation catch-up (asked 2026-12-20); 29,159 star on 2026-12-21
+- Date: 2026-12-21
+- Learnable slice: Rust + GPUI Kit task-manager alternative with process trees, longer local resource history (30 days by default), and optional read-only MCP that is off by default. README speed comparisons are the project's own measurements. Distinct from other repositories named Argus. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.15
+
+### 2026-12-21 · source 1 (FOSDEM / CCC / talk tools)
+
+Family **1** ledger-era pass. FOSDEM 2026 FPGA/VLSI, embedded, SDR/DSP, and open-hardware devroom listings were reviewed, plus a bounded look at the Black Hat USA 2026 Arsenal tool list. After this pass `last_completed_family` is 1 and `next_family` is 2. The eight-family processed-through watermark stays null (talk listings were sampled, not exhaustively paginated). Official URLs rechecked 2026-12-21.
+
+- Name: FABulous
+- Platform: Python 3.12+ eFPGA generation framework (Linux-oriented CAD flow; not a phone app)
+- Site or repo: https://github.com/FPGA-Research/FABulous · https://fabulous.readthedocs.io/
+- Paid: free open source (Apache-2.0)
+- Source: FOSDEM 2026 FPGA and VLSI devroom, "From Specification to Silicon: Building a Tapeout Ready Custom eFPGA with the FABulous 2.0 Framework"; 326 star on 2026-12-21
+- Date: 2026-12-21
+- Learnable slice: CSV-defined embedded FPGA fabric plus an open CAD flow (Yosys, nextpnr, LibreLane) toward GDSII, including frame-based partial reconfiguration. Silicon-proven wording is a project claim. Product row: [03-electronics-radio](/catalog/03-electronics-radio/README) §3.3
+
+Reviewed, not published: ZigRadio (https://github.com/vsergeev/zigradio, MIT, 54 star; FOSDEM 2026 SDR/DSP flow-graph framework, below the star bar); MicroPythonOS (https://github.com/MicroPythonOS/MicroPythonOS, MIT, 793 star; FOSDEM 2026 embedded talk, kept as a later candidate under the weekly yield cap). Snagboot was already cataloged from an earlier family 1 pass.
+
+### 2026-12-21 · exploratory source + mobile sweep
+
+Exploratory source (does not replace family 1): first bounded pass on [Awesome Rust Weekly / LibHunt](https://rust.libhunt.com/newsletter/547) issue 547 (2026-12-17). No coverage watermark.
+
+- Name: Usque
+- Platform: Windows, macOS, Linux, Android / Android TV. iOS is outside this release
+- Site or repo: https://github.com/GeorgeXie2333/usque-app
+- Paid: free open source (MIT). Uses Cloudflare WARP accounts; WARP pricing is not recorded here
+- Source: Awesome Rust Weekly issue 547, 2026-12-17; 1,941 star on 2026-12-21
+- Date: 2026-12-21
+- Learnable slice: unofficial WARP MASQUE client with system VPN plus local SOCKS5/HTTP proxy, written as a Flutter UI over a Rust engine. Not an official Cloudflare client. Product row: [09-network](/catalog/09-network/README) §9.15; mobile row: [mobile-utility-tools.md](/mobile-utility-tools) §2.5
+
+Reviewed from the same newsletter, not published: solidcore (https://github.com/tangency-labs/solidcore, Apache-2.0, 596 star; Rust CAD B-rep kernel port, left aside under the weekly yield cap). gpui was already represented through Zed.
+
+Short mobile-utility pass: [This Week in F-Droid week 51](https://f-droid.org/en/2026/12/14/twif.html) (2026-12-14) newly added apps, plus [offa/android-foss](https://github.com/offa/android-foss) additions after 2026-12-13. No new mobile-utility row from that pass. Previously skipped TWIF names (Miroir, PeakPing GPS altimeter, ViBRo Navigator, DevToys) appeared again and stay skipped. KyuubiMask (notification-content mask, 24 star) is below the star bar and is not a network utility. Usque is filed in the mobile VPN section because the exploratory find includes Android, not because the TWIF pass produced it. No mobile coverage watermark.
+
+
 ---
 
 ## 9. Other classes (seeds)

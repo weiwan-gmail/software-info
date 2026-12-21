@@ -42,6 +42,8 @@ Harvest 2026-11-30 (source 6): **QuadRF** (Scale RF) — modular 4×4 MIMO SDR t
 
 **Open source:** KiCad mirror 2,900 · LibrePCB 2,973 · Yosys 4,716 · Verilator 3,887 · GHDL 2,871 · logisim-evolution 7,496
 
+Harvest 2026-12-21 (family 1, FOSDEM 2026 FPGA/VLSI talk): **FABulous** — open-source embedded FPGA (eFPGA) framework. [FPGA-Research/FABulous](https://github.com/FPGA-Research/FABulous) · [docs](https://fabulous.readthedocs.io/) · 326 star (2026-12-21) · Apache-2.0 · Python 3.12+. Generates FPGA fabric from a CSV fabric definition and uses Yosys, nextpnr, and LibreLane toward GDSII. README says it is silicon-proven across several process nodes and supports frame-based partial reconfiguration; those are project claims, not checks from this harvest. README warns that `main` is active development and tagged releases should be used for production. Latest release **v2.3.1** (2026-11-30). Not a desktop FPGA IDE replacement for Vivado. Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1.
+
 **Free closed-source**
 
 | Name | Site | Notes |

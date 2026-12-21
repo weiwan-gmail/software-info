@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 72,
-  "updated_at_utc": "2026-12-17T13:37:23.000Z",
+  "generation": 87,
+  "updated_at_utc": "2026-12-21T00:53:11.821Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -32,17 +32,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-17T13:35:00.000Z",
+        "run_start_utc": "2026-12-21T00:53:11.821Z",
         "pages_complete": false,
-        "extracted_count": 13,
-        "accounted_count": 13,
+        "extracted_count": 1,
+        "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-17T13:35:00.000Z"
+        "to_utc": "2026-12-21T00:53:11.821Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-17: explicit request to research orgmio/mio and register recently discussed tools missing from the catalog (WinFsp, Dokany, TailRemote, Freefall, Skydive, and high-star desktop computer-use repos). Published 11; skipped 2 below_bar prototypes (thisnick/agent-rdp, kortix-ai/agent-computer-use). Not a record-by-record bootstrap of the full transcript. processed_through_utc stays null; bootstrap_needed remains true."
+      "note": "2026-12-21 weekly harvest: published Ray-lea/Argus from the 2026-12-20 discussion. Earlier bootstrap candidates are already accounted. Not a record-by-record bootstrap of the full transcript. processed_through_utc stays null; bootstrap_needed remains true."
     },
     "eight_family_rotation": {
       "kind": "source_rotation",
@@ -52,28 +52,28 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-14T00:50:50.139Z",
+        "run_start_utc": "2026-12-21T00:53:11.821Z",
         "pages_complete": false,
-        "extracted_count": 5,
-        "accounted_count": 5,
+        "extracted_count": 3,
+        "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-14T00:50:50.139Z"
+        "to_utc": "2026-12-21T00:53:11.821Z"
       },
       "last_complete_run": null,
       "family_count": 8,
-      "last_completed_family": 8,
-      "next_family": 1,
-      "last_completed_date": "2026-12-14",
+      "last_completed_family": 1,
+      "next_family": 2,
+      "last_completed_date": "2026-12-21",
       "last_completed_timezone": "Asia/Shanghai",
-      "reported_last_run_local": "2026-12-14 08:50 Asia/Shanghai",
-      "reported_last_run_utc": "2026-12-14T00:50:50.139Z",
+      "reported_last_run_local": "2026-12-21 08:53 Asia/Shanghai",
+      "reported_last_run_utc": "2026-12-21T00:53:11.821Z",
       "pointer_basis": "ledger_era_family_pass",
       "evidence": {
         "kind": "ledger_era_family_pass",
-        "summary": "Family 8 pass 2026-12-14 Asia/Shanghai: GitHub searches for Da Liu Ren, Qi Men Dun Jia, Mei Hua, Liu Yao, Taiyi and Zi Wei charting repositories plus kentang2017 charting packages. Published qfdk/qimen. Skipped kinliuren and kintaiyi (optional AI-analysis layer), kinqimen (no license file), mingpan (later candidate, yield cap). Searches were sampled, not exhaustively paginated, so processed_through_utc stays null.",
-        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 \u00b7 source 8 are older than the ledger-era family completions and must not overwrite the pointer."
+        "summary": "Family 1 pass 2026-12-21 Asia/Shanghai: FOSDEM 2026 FPGA/VLSI, embedded, SDR/DSP and open-hardware devroom listings plus a bounded Black Hat USA 2026 Arsenal list. Published FPGA-Research/FABulous. Skipped vsergeev/zigradio (below bar) and MicroPythonOS/MicroPythonOS (later candidate, yield cap). Listings were sampled, not exhaustively paginated, so processed_through_utc stays null.",
+        "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 · source 8 are older than the ledger-era family completions and must not overwrite the pointer."
       },
       "families": [
         {
@@ -90,7 +90,7 @@
         },
         {
           "id": 4,
-          "label": "regional / non-English curation + F-Droid (2026-11-16 pass: \u7a93\u306e\u675c + TWIF46)"
+          "label": "regional / non-English curation + F-Droid (2026-11-16 pass: 窓の杜 + TWIF46)"
         },
         {
           "id": 5,
@@ -109,7 +109,7 @@
           "label": "source 8 (heading unnamed; 2026-10-19 catalog rows)"
         }
       ],
-      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 8 on 2026-12-14 Asia/Shanghai), not max heading number in the synced catalog. processed_through_utc stays null because family searches were sampled, not exhaustively paginated."
+      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 1 on 2026-12-21 Asia/Shanghai), not max heading number in the synced catalog. processed_through_utc stays null because family searches were sampled, not exhaustively paginated."
     },
     "weekly_exploratory": {
       "kind": "exploratory_sources",
@@ -119,17 +119,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-14T00:50:50.139Z",
+        "run_start_utc": "2026-12-21T00:53:11.821Z",
         "pages_complete": false,
-        "extracted_count": 3,
-        "accounted_count": 3,
+        "extracted_count": 2,
+        "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-14T00:50:50.139Z"
+        "to_utc": "2026-12-21T00:53:11.821Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-14 first pass: Flathub recently added apps API https://flathub.org/api/v2/collection/recently-added (package new-entry feed), plus a glance at It's FOSS News https://itsfoss.com/news/. Published DashBeam. Skipped Vino (components withheld during patent dispute) and Louper (below bar). Flathub feed is a productive candidate for later supplementary rotation. No coverage watermark."
+      "note": "2026-12-21 first pass: Awesome Rust Weekly / LibHunt https://rust.libhunt.com/newsletter/547 (issue 547, 2026-12-17). Published Usque (GeorgeXie2333/usque-app). Skipped solidcore (yield cap). Productive candidate for later supplementary rotation. No coverage watermark."
     },
     "mobile_utility": {
       "kind": "mobile_utility_pass",
@@ -139,17 +139,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-14T00:50:50.139Z",
+        "run_start_utc": "2026-12-21T00:53:11.821Z",
         "pages_complete": false,
-        "extracted_count": 5,
-        "accounted_count": 5,
+        "extracted_count": 1,
+        "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-14T00:50:50.139Z"
+        "to_utc": "2026-12-21T00:53:11.821Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-14 short pass: F-Droid repo index apps added since 2026-12-02 (no TWIF newer than week 49 / 2026-12-01 in the feed) plus offa/android-foss additions since 2026-12-06. No new mobile row. Skipped ViBRo Navigator, PeakPing, Miroir, DevToys Android and Lightweight-SRT (below bar). No mobile coverage watermark."
+      "note": "2026-12-21 short pass: F-Droid TWIF week 51 (2026-12-14) newly added apps plus offa/android-foss additions after 2026-12-13. No new mobile row from this pass. Skipped KyuubiMask (below bar). Earlier below-bar TWIF names reappeared and stay skipped. No mobile coverage watermark."
     }
   },
   "queue": [
@@ -1770,6 +1770,102 @@
       "verification_date_utc": "2026-12-17",
       "content_commit_sha": null,
       "notes": "below bar; ~69-star archived CDP-inject prototype; stop-maintained"
+    },
+    {
+      "canonical_url": "https://github.com/ray-lea/argus",
+      "aliases": [
+        "https://argustask.com"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-21T00:53:11.821Z",
+      "accounted_at_utc": "2026-12-21T00:53:11.821Z",
+      "verification_date_utc": "2026-12-21",
+      "content_commit_sha": null,
+      "notes": "A: discussed 2026-12-20; Windows task-manager alternative; Rust + GPUI Kit; AGPL-3.0-or-later; 29159 star 2026-12-21"
+    },
+    {
+      "canonical_url": "https://github.com/fpga-research/fabulous",
+      "aliases": [
+        "https://fabulous.readthedocs.io"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-21T00:53:11.821Z",
+      "accounted_at_utc": "2026-12-21T00:53:11.821Z",
+      "verification_date_utc": "2026-12-21",
+      "content_commit_sha": null,
+      "notes": "B family 1: FOSDEM 2026 FPGA/VLSI eFPGA framework; Apache-2.0; 326 star 2026-12-21"
+    },
+    {
+      "canonical_url": "https://github.com/vsergeev/zigradio",
+      "aliases": [
+        "https://zigradio.org"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-21T00:53:11.821Z",
+      "accounted_at_utc": "2026-12-21T00:53:11.821Z",
+      "verification_date_utc": "2026-12-21",
+      "content_commit_sha": null,
+      "notes": "B family 1: FOSDEM 2026 SDR/DSP Zig flow-graph framework; MIT; 54 star 2026-12-21"
+    },
+    {
+      "canonical_url": "https://github.com/micropythonos/micropythonos",
+      "aliases": [
+        "https://micropythonos.com"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-21T00:53:11.821Z",
+      "accounted_at_utc": "2026-12-21T00:53:11.821Z",
+      "verification_date_utc": "2026-12-21",
+      "content_commit_sha": null,
+      "notes": "B family 1: FOSDEM 2026 embedded talk; MIT; 793 star 2026-12-21; later candidate under weekly yield cap"
+    },
+    {
+      "canonical_url": "https://github.com/georgexie2333/usque-app",
+      "aliases": [],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-21T00:53:11.821Z",
+      "accounted_at_utc": "2026-12-21T00:53:11.821Z",
+      "verification_date_utc": "2026-12-21",
+      "content_commit_sha": null,
+      "notes": "C: Awesome Rust Weekly / LibHunt issue 547 (2026-12-17); unofficial WARP MASQUE client; MIT; 1941 star 2026-12-21"
+    },
+    {
+      "canonical_url": "https://github.com/tangency-labs/solidcore",
+      "aliases": [
+        "https://tangency-labs.github.io/solidcore"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-21T00:53:11.821Z",
+      "accounted_at_utc": "2026-12-21T00:53:11.821Z",
+      "verification_date_utc": "2026-12-21",
+      "content_commit_sha": null,
+      "notes": "C: Awesome Rust Weekly issue 547; Apache-2.0; 596 star 2026-12-21; CAD kernel left aside under weekly yield cap"
+    },
+    {
+      "canonical_url": "https://github.com/soraiyu/kyuubimask",
+      "aliases": [
+        "https://f-droid.org/packages/com.rtneg.kyuubimask"
+      ],
+      "status": "skipped",
+      "skip_reason": "below_bar",
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-21T00:53:11.821Z",
+      "accounted_at_utc": "2026-12-21T00:53:11.821Z",
+      "verification_date_utc": "2026-12-21",
+      "content_commit_sha": null,
+      "notes": "Mobile: android-foss addition 2026-12-14; notification-content mask; MIT; 24 star 2026-12-21; not a network utility"
     }
   ],
   "notes": [
@@ -1780,6 +1876,7 @@
     "2026-11-30 weekly harvest: conversation catch-up published WebRTC Network Limiter; family 6 published QuadRF and advanced last_completed_family 6 -> next 7; exploratory console.dev published Voiden; mobile TWIF 48 yield 0 published; conversation/exploratory/mobile/eight-family watermarks stay unset.",
     "2026-12-07 weekly harvest: conversation catch-up found no new product (RPC-location question only); family 7 published Galaxy and advanced last_completed_family 7 -> next 8; exploratory Terminal Trove published sdrtop; mobile TWIF 49 published Shizako; conversation/exploratory/mobile/eight-family watermarks stay unset.",
     "2026-12-13 conversation catch-up: published VMPal and Sculta on an explicit catalog request. Not a completed transcript scan; conversation/exploratory/mobile/eight-family watermarks stay unset. Family pointer remains 7 completed / next 8.",
-    "2026-12-14 weekly harvest: conversation catch-up published StemDeck; family 8 published qfdk/qimen and advanced last_completed_family 8 -> next 1; exploratory Flathub recently-added feed published DashBeam; mobile pass published nothing (below-bar finds only). conversation/exploratory/mobile/eight-family watermarks stay unset."
+    "2026-12-14 weekly harvest: conversation catch-up published StemDeck; family 8 published qfdk/qimen and advanced last_completed_family 8 -> next 1; exploratory Flathub recently-added feed published DashBeam; mobile pass published nothing (below-bar finds only). conversation/exploratory/mobile/eight-family watermarks stay unset.",
+    "2026-12-21 weekly harvest: conversation catch-up published Argus (Ray-lea); family 1 published FABulous and advanced last_completed_family 1 -> next 2; exploratory Awesome Rust Weekly published Usque; mobile pass published nothing new. conversation/exploratory/mobile/eight-family watermarks stay unset."
   ]
 }

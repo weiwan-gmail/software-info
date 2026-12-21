@@ -268,3 +268,15 @@ Stars as of 2026-12-17 GitHub API. These drive the **whole desktop** (accessibil
 
 Low-star desktop-DOM prototypes discussed in the same thread ([thisnick/agent-rdp](https://github.com/thisnick/agent-rdp), [kortix-ai/agent-computer-use](https://github.com/kortix-ai/agent-computer-use)) were **not** cataloged — below the star bar.
 
+## 1.15 Windows task manager alternative (harvest 2026-12-21)
+
+Stars as of 2026-12-21 GitHub API. Desktop process and resource monitor, not a computer-use agent ([§1.14](#114-desktop-computer-use-agents-harvest-2026-12-17)). Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1. Do not install it from this harvest.
+
+**Open source**
+
+| Repo / site | star (2026-12-21) | License | Notes |
+|---|---:|---|---|
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) · [argustask.com](https://argustask.com) | 29,159 | AGPL-3.0-or-later | **Argus**: Windows task-manager alternative written in Rust with GPUI Kit. README: Windows 10 22H2 (build 19045) or later, including Windows 11, x64 and ARM64; DirectX 11. Process views (by app, tree, or list), per-core performance, optional CPU temperature/power via kernel sensors (PawnIO), disk SMART, file-lock and port inspection, and resource-history kept 30 days by default. Optional privileged service and Task Manager replacement are off unless enabled. Read-only local MCP for AI clients on the same PC is **off by default** and uses a named pipe limited to the current user. README comparison timings against the system Task Manager are the project's own measurements, not re-measured here. Developer docs describe Authenticode signing of release executables; this harvest did not download or verify a binary. Latest release **v0.9.1** (2026-12-17). Distinct from other projects named Argus |
+
+**Free closed-source / paid:** none recorded for this row. Do not invent prices.
+

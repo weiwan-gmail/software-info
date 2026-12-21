@@ -411,3 +411,15 @@ Stars as of 2026-12-17 GitHub API. **Early-stage** star count (28). Included bec
 
 **Free closed-source / paid:** none recorded. Do not invent prices.
 
+## 9.15 Unofficial WARP MASQUE client — Usque (harvest 2026-12-21)
+
+Stars as of 2026-12-21 GitHub API. Client for Cloudflare WARP over MASQUE, not an overlay mesh in [§9.1](#91-overlay-networks--tunnels) and not the MIO proxy protocol in [§9.14](#914-proxy-protocol--mio-harvest-2026-12-17). Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1. Do not install it from this harvest.
+
+**Open source**
+
+| Repo / site | star (2026-12-21) | License | Notes |
+|---|---:|---|---|
+| [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | 1,941 | MIT | **Usque** GUI: unofficial client compatible with Cloudflare WARP. README: not affiliated with, sponsored by, or endorsed by Cloudflare. Flutter UI and Rust MASQUE engine (HTTP/3 with HTTP/2 fallback). Platforms listed: Windows, macOS, Linux, Android / Android TV (Android 8.0 / API 26). iOS, store distribution, and a public CLI are outside this release's scope. Modes: system VPN (TUN), SOCKS5, and HTTP proxy. Optional chain proxy can leave WARP through OpenVPN, WireGuard, or other proxies. Zero Trust enrollment is marked experimental and is not full Cloudflare One Client compatibility. Protocol behavior follows [Diniboy1123/usque](https://github.com/Diniboy1123/usque), a separate MIT reimplementation, not this GUI. macOS packages are project self-signed, not Apple-notarized. Performance wording is the project's own. Latest release **v0.4.0** (2026-12-10) |
+
+**Free closed-source / paid:** Cloudflare WARP itself is a separate service. Do not invent prices.
+
