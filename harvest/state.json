@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 87,
-  "updated_at_utc": "2026-12-21T00:53:11.821Z",
+  "generation": 88,
+  "updated_at_utc": "2026-12-21T00:59:18.000Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -9,17 +9,18 @@
       "recorded_at_utc": "2026-12-13T12:46:10.816Z"
     },
     "publication": {
-      "content_commit_sha": "f836ff678dbdd62cd3413187a8233ccb2f62fbb5",
-      "pages_run_id": "50065415438",
-      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/50065415438",
+      "content_commit_sha": "c3234096f2210a4b9f82c98c4a111c35f49b5b2e",
+      "pages_run_id": "50704284608",
+      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/50704284608",
       "live_urls": [
-        "https://weiwan-gmail.github.io/software-info/catalog/09-network/README.html",
         "https://weiwan-gmail.github.io/software-info/catalog/01-platform-tools/README.html",
-        "https://weiwan-gmail.github.io/software-info/catalog/",
-        "https://weiwan-gmail.github.io/software-info/tools-by-platform.html"
+        "https://weiwan-gmail.github.io/software-info/catalog/03-electronics-radio/README.html",
+        "https://weiwan-gmail.github.io/software-info/catalog/09-network/README.html",
+        "https://weiwan-gmail.github.io/software-info/tools-by-platform.html",
+        "https://weiwan-gmail.github.io/software-info/mobile-utility-tools.html"
       ],
-      "verified_at_utc": "2026-12-17T13:37:23.000Z",
-      "scope": "2026-12-17 conversation catch-up catalog entries (MIO, TailRemote, WinFsp, Dokany, Freefall, Skydive, Cua, agent-desktop, Windows-MCP, UFO, Terminator); not a complete transcript scan",
+      "verified_at_utc": "2026-12-21T00:59:18.000Z",
+      "scope": "2026-12-21 weekly harvest catalog entries (Argus, FABulous, Usque); not a complete transcript scan",
       "note": "Points at a verified content SHA, not at a later harvest/state-only commit."
     }
   },
@@ -1782,7 +1783,7 @@
       "queued_at_utc": "2026-12-21T00:53:11.821Z",
       "accounted_at_utc": "2026-12-21T00:53:11.821Z",
       "verification_date_utc": "2026-12-21",
-      "content_commit_sha": null,
+      "content_commit_sha": "c3234096f2210a4b9f82c98c4a111c35f49b5b2e",
       "notes": "A: discussed 2026-12-20; Windows task-manager alternative; Rust + GPUI Kit; AGPL-3.0-or-later; 29159 star 2026-12-21"
     },
     {
@@ -1796,7 +1797,7 @@
       "queued_at_utc": "2026-12-21T00:53:11.821Z",
       "accounted_at_utc": "2026-12-21T00:53:11.821Z",
       "verification_date_utc": "2026-12-21",
-      "content_commit_sha": null,
+      "content_commit_sha": "c3234096f2210a4b9f82c98c4a111c35f49b5b2e",
       "notes": "B family 1: FOSDEM 2026 FPGA/VLSI eFPGA framework; Apache-2.0; 326 star 2026-12-21"
     },
     {
@@ -1836,7 +1837,7 @@
       "queued_at_utc": "2026-12-21T00:53:11.821Z",
       "accounted_at_utc": "2026-12-21T00:53:11.821Z",
       "verification_date_utc": "2026-12-21",
-      "content_commit_sha": null,
+      "content_commit_sha": "c3234096f2210a4b9f82c98c4a111c35f49b5b2e",
       "notes": "C: Awesome Rust Weekly / LibHunt issue 547 (2026-12-17); unofficial WARP MASQUE client; MIT; 1941 star 2026-12-21"
     },
     {
