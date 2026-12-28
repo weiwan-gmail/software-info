@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 89,
-  "updated_at_utc": "2026-12-28T00:54:50.837Z",
+  "generation": 90,
+  "updated_at_utc": "2026-12-28T01:03:40.452Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -9,18 +9,17 @@
       "recorded_at_utc": "2026-12-13T12:46:10.816Z"
     },
     "publication": {
-      "content_commit_sha": "c3234096f2210a4b9f82c98c4a111c35f49b5b2e",
-      "pages_run_id": "50704284608",
-      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/50704284608",
+      "content_commit_sha": "fa8a480d5aa3c0c31e8c321964773f810f650591",
+      "pages_run_id": "52199245203",
+      "pages_run_url": "https://github.com/weiwan-gmail/software-info/actions/runs/52199245203",
       "live_urls": [
-        "https://weiwan-gmail.github.io/software-info/catalog/01-platform-tools/README.html",
-        "https://weiwan-gmail.github.io/software-info/catalog/03-electronics-radio/README.html",
         "https://weiwan-gmail.github.io/software-info/catalog/09-network/README.html",
-        "https://weiwan-gmail.github.io/software-info/tools-by-platform.html",
-        "https://weiwan-gmail.github.io/software-info/mobile-utility-tools.html"
+        "https://weiwan-gmail.github.io/software-info/catalog/01-platform-tools/README.html",
+        "https://weiwan-gmail.github.io/software-info/mobile-utility-tools.html",
+        "https://weiwan-gmail.github.io/software-info/tools-by-platform.html"
       ],
-      "verified_at_utc": "2026-12-21T00:59:18.000Z",
-      "scope": "2026-12-21 weekly harvest catalog entries (Argus, FABulous, Usque); not a complete transcript scan",
+      "verified_at_utc": "2026-12-28T01:03:40.452Z",
+      "scope": "2026-12-28 weekly harvest catalog entries (ProxiFyre, ProxyBridge, graftcp, OpenUEM, Ping, Rune, URnetwork); not a complete transcript scan",
       "note": "Points at a verified content SHA, not at a later harvest/state-only commit."
     }
   },
@@ -1877,7 +1876,7 @@
       "queued_at_utc": "2026-12-28T00:54:50.837Z",
       "accounted_at_utc": "2026-12-28T00:54:50.837Z",
       "verification_date_utc": "2026-12-28",
-      "content_commit_sha": null,
+      "content_commit_sha": "fa8a480d5aa3c0c31e8c321964773f810f650591",
       "notes": "A: 2026-12-22 Proxifier discussion; Windows per-app SOCKS5 proxifier via NDISAPI; AGPL-3.0; 1768 star 2026-12-28"
     },
     {
@@ -1891,7 +1890,7 @@
       "queued_at_utc": "2026-12-28T00:54:50.837Z",
       "accounted_at_utc": "2026-12-28T00:54:50.837Z",
       "verification_date_utc": "2026-12-28",
-      "content_commit_sha": null,
+      "content_commit_sha": "fa8a480d5aa3c0c31e8c321964773f810f650591",
       "notes": "A: 2026-12-22 Proxifier discussion; cross-platform per-app transparent proxy; MIT; 7993 star 2026-12-28"
     },
     {
@@ -1903,7 +1902,7 @@
       "queued_at_utc": "2026-12-28T00:54:50.837Z",
       "accounted_at_utc": "2026-12-28T00:54:50.837Z",
       "verification_date_utc": "2026-12-28",
-      "content_commit_sha": null,
+      "content_commit_sha": "fa8a480d5aa3c0c31e8c321964773f810f650591",
       "notes": "A: 2026-12-22 Proxifier discussion; Linux per-process ptrace/seccomp-BPF proxy redirector; GPL-3.0; 2646 star 2026-12-28"
     },
     {
@@ -1917,7 +1916,7 @@
       "queued_at_utc": "2026-12-28T00:54:50.837Z",
       "accounted_at_utc": "2026-12-28T00:54:50.837Z",
       "verification_date_utc": "2026-12-28",
-      "content_commit_sha": null,
+      "content_commit_sha": "fa8a480d5aa3c0c31e8c321964773f810f650591",
       "notes": "A: 2026-12-25 explicit user request; self-hosted Go/NATS UEM with RustDesk integration; Apache-2.0; 136 star 2026-12-28 (early 0.x)"
     },
     {
@@ -1929,7 +1928,7 @@
       "queued_at_utc": "2026-12-28T00:54:50.837Z",
       "accounted_at_utc": "2026-12-28T00:54:50.837Z",
       "verification_date_utc": "2026-12-28",
-      "content_commit_sha": null,
+      "content_commit_sha": "fa8a480d5aa3c0c31e8c321964773f810f650591",
       "notes": "B family 2: usesthis.com (Manuel Moreale 2026-10-24); native macOS menu-bar uptime monitor; closed-source freemium"
     },
     {
@@ -1957,7 +1956,7 @@
       "queued_at_utc": "2026-12-28T00:54:50.837Z",
       "accounted_at_utc": "2026-12-28T00:54:50.837Z",
       "verification_date_utc": "2026-12-28",
-      "content_commit_sha": null,
+      "content_commit_sha": "fa8a480d5aa3c0c31e8c321964773f810f650591",
       "notes": "C: Golang Weekly issue 629 (2026-12-18); native GPU-accelerated Go IDE & terminal multiplexer; GPL-3.0; 1982 star 2026-12-28"
     },
     {
@@ -1986,7 +1985,7 @@
       "queued_at_utc": "2026-12-28T00:54:50.837Z",
       "accounted_at_utc": "2026-12-28T00:54:50.837Z",
       "verification_date_utc": "2026-12-28",
-      "content_commit_sha": null,
+      "content_commit_sha": "fa8a480d5aa3c0c31e8c321964773f810f650591",
       "notes": "Mobile: offa/android-foss VPN addition 2026-12-23; decentralized two-hop VPN client; MPL-2.0; 262 star 2026-12-28"
     }
   ],
