@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation": 88,
-  "updated_at_utc": "2026-12-21T00:59:18.000Z",
+  "generation": 89,
+  "updated_at_utc": "2026-12-28T00:54:50.837Z",
   "clocks": {
     "site_last_modified": {
       "meaning": "Git lastUpdated for site pages. Not a harvest cursor.",
@@ -33,17 +33,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-21T00:53:11.821Z",
+        "run_start_utc": "2026-12-28T00:54:50.837Z",
         "pages_complete": false,
-        "extracted_count": 1,
+        "extracted_count": 4,
         "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-21T00:53:11.821Z"
+        "to_utc": "2026-12-28T00:54:50.837Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-21 weekly harvest: published Ray-lea/Argus from the 2026-12-20 discussion. Earlier bootstrap candidates are already accounted. Not a record-by-record bootstrap of the full transcript. processed_through_utc stays null; bootstrap_needed remains true."
+      "note": "2026-12-28 weekly harvest: published ProxiFyre, ProxyBridge, graftcp (from 2026-12-22 Proxifier discussion) and OpenUEM (explicit 2026-12-25 request). Not a record-by-record bootstrap of the full transcript. processed_through_utc stays null; bootstrap_needed remains true."
     },
     "eight_family_rotation": {
       "kind": "source_rotation",
@@ -53,27 +53,27 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-21T00:53:11.821Z",
+        "run_start_utc": "2026-12-28T00:54:50.837Z",
         "pages_complete": false,
-        "extracted_count": 3,
+        "extracted_count": 2,
         "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-21T00:53:11.821Z"
+        "to_utc": "2026-12-28T00:54:50.837Z"
       },
       "last_complete_run": null,
       "family_count": 8,
-      "last_completed_family": 1,
-      "next_family": 2,
-      "last_completed_date": "2026-12-21",
+      "last_completed_family": 2,
+      "next_family": 3,
+      "last_completed_date": "2026-12-28",
       "last_completed_timezone": "Asia/Shanghai",
-      "reported_last_run_local": "2026-12-21 08:53 Asia/Shanghai",
-      "reported_last_run_utc": "2026-12-21T00:53:11.821Z",
+      "reported_last_run_local": "2026-12-28 08:54 Asia/Shanghai",
+      "reported_last_run_utc": "2026-12-28T00:54:50.837Z",
       "pointer_basis": "ledger_era_family_pass",
       "evidence": {
         "kind": "ledger_era_family_pass",
-        "summary": "Family 1 pass 2026-12-21 Asia/Shanghai: FOSDEM 2026 FPGA/VLSI, embedded, SDR/DSP and open-hardware devroom listings plus a bounded Black Hat USA 2026 Arsenal list. Published FPGA-Research/FABulous. Skipped vsergeev/zigradio (below bar) and MicroPythonOS/MicroPythonOS (later candidate, yield cap). Listings were sampled, not exhaustively paginated, so processed_through_utc stays null.",
+        "summary": "Family 2 pass 2026-12-28 Asia/Shanghai: recent usesthis.com interviews plus Lobsters ask/show threads (including 2026-12-09 infosec setup thread). Published Ping (Neat Software). Halloy, Numi, and Lazy Nezumi Pro were already cataloged. Skipped mssun/passforios (yield cap). Listings were sampled, not exhaustively paginated, so processed_through_utc stays null.",
         "not_used_as_pointer": "Synced catalog headings through ### 2026-10-19 · source 8 are older than the ledger-era family completions and must not overwrite the pointer."
       },
       "families": [
@@ -110,7 +110,7 @@
           "label": "source 8 (heading unnamed; 2026-10-19 catalog rows)"
         }
       ],
-      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 1 on 2026-12-21 Asia/Shanghai), not max heading number in the synced catalog. processed_through_utc stays null because family searches were sampled, not exhaustively paginated."
+      "note": "Family ids are weekly source-rotation slots, not catalog domains. Pointer follows the newest dated completion (family 2 on 2026-12-28 Asia/Shanghai), not max heading number in the synced catalog. processed_through_utc stays null because family searches were sampled, not exhaustively paginated."
     },
     "weekly_exploratory": {
       "kind": "exploratory_sources",
@@ -120,17 +120,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-21T00:53:11.821Z",
+        "run_start_utc": "2026-12-28T00:54:50.837Z",
         "pages_complete": false,
         "extracted_count": 2,
         "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-21T00:53:11.821Z"
+        "to_utc": "2026-12-28T00:54:50.837Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-21 first pass: Awesome Rust Weekly / LibHunt https://rust.libhunt.com/newsletter/547 (issue 547, 2026-12-17). Published Usque (GeorgeXie2333/usque-app). Skipped solidcore (yield cap). Productive candidate for later supplementary rotation. No coverage watermark."
+      "note": "2026-12-28 first pass: Golang Weekly https://golangweekly.com/issues/629 (issue 629, 2026-12-18). Published Rune (unstablebuild/rune). Skipped wailsapp/wails (yield cap). Productive candidate for later supplementary rotation. No coverage watermark."
     },
     "mobile_utility": {
       "kind": "mobile_utility_pass",
@@ -140,17 +140,17 @@
       "overlap_window_seconds": 86400,
       "last_run": {
         "status": "partial",
-        "run_start_utc": "2026-12-21T00:53:11.821Z",
+        "run_start_utc": "2026-12-28T00:54:50.837Z",
         "pages_complete": false,
         "extracted_count": 1,
         "accounted_count": 0,
         "error": "partial_history",
         "bootstrap": true,
         "from_utc": null,
-        "to_utc": "2026-12-21T00:53:11.821Z"
+        "to_utc": "2026-12-28T00:54:50.837Z"
       },
       "last_complete_run": null,
-      "note": "2026-12-21 short pass: F-Droid TWIF week 51 (2026-12-14) newly added apps plus offa/android-foss additions after 2026-12-13. No new mobile row from this pass. Skipped KyuubiMask (below bar). Earlier below-bar TWIF names reappeared and stay skipped. No mobile coverage watermark."
+      "note": "2026-12-28 short pass: F-Droid TWIF week 52 (2026-12-21) newly added apps plus offa/android-foss additions after 2026-12-21. Published URnetwork (urnetwork/android). No mobile coverage watermark."
     }
   },
   "queue": [
@@ -1867,6 +1867,127 @@
       "verification_date_utc": "2026-12-21",
       "content_commit_sha": null,
       "notes": "Mobile: android-foss addition 2026-12-14; notification-content mask; MIT; 24 star 2026-12-21; not a network utility"
+    },
+    {
+      "canonical_url": "https://github.com/wiresock/proxifyre",
+      "aliases": [],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-28T00:54:50.837Z",
+      "accounted_at_utc": "2026-12-28T00:54:50.837Z",
+      "verification_date_utc": "2026-12-28",
+      "content_commit_sha": null,
+      "notes": "A: 2026-12-22 Proxifier discussion; Windows per-app SOCKS5 proxifier via NDISAPI; AGPL-3.0; 1768 star 2026-12-28"
+    },
+    {
+      "canonical_url": "https://github.com/interceptsuite/proxybridge",
+      "aliases": [
+        "https://proxybridge.interceptsuite.com/download"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-28T00:54:50.837Z",
+      "accounted_at_utc": "2026-12-28T00:54:50.837Z",
+      "verification_date_utc": "2026-12-28",
+      "content_commit_sha": null,
+      "notes": "A: 2026-12-22 Proxifier discussion; cross-platform per-app transparent proxy; MIT; 7993 star 2026-12-28"
+    },
+    {
+      "canonical_url": "https://github.com/hmgle/graftcp",
+      "aliases": [],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-28T00:54:50.837Z",
+      "accounted_at_utc": "2026-12-28T00:54:50.837Z",
+      "verification_date_utc": "2026-12-28",
+      "content_commit_sha": null,
+      "notes": "A: 2026-12-22 Proxifier discussion; Linux per-process ptrace/seccomp-BPF proxy redirector; GPL-3.0; 2646 star 2026-12-28"
+    },
+    {
+      "canonical_url": "https://github.com/open-uem/openuem-console",
+      "aliases": [
+        "https://openuem.eu"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "conversation_catchup",
+      "queued_at_utc": "2026-12-28T00:54:50.837Z",
+      "accounted_at_utc": "2026-12-28T00:54:50.837Z",
+      "verification_date_utc": "2026-12-28",
+      "content_commit_sha": null,
+      "notes": "A: 2026-12-25 explicit user request; self-hosted Go/NATS UEM with RustDesk integration; Apache-2.0; 136 star 2026-12-28 (early 0.x)"
+    },
+    {
+      "canonical_url": "https://ping.neat.software",
+      "aliases": [],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-28T00:54:50.837Z",
+      "accounted_at_utc": "2026-12-28T00:54:50.837Z",
+      "verification_date_utc": "2026-12-28",
+      "content_commit_sha": null,
+      "notes": "B family 2: usesthis.com (Manuel Moreale 2026-10-24); native macOS menu-bar uptime monitor; closed-source freemium"
+    },
+    {
+      "canonical_url": "https://github.com/mssun/passforios",
+      "aliases": [
+        "https://mssun.github.io/passforios"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "eight_family_rotation",
+      "queued_at_utc": "2026-12-28T00:54:50.837Z",
+      "accounted_at_utc": "2026-12-28T00:54:50.837Z",
+      "verification_date_utc": "2026-12-28",
+      "content_commit_sha": null,
+      "notes": "B family 2: Lobsters 2026-12-09 infosec thread; MIT; 1654 star 2026-12-28; later candidate under weekly yield cap"
+    },
+    {
+      "canonical_url": "https://github.com/unstablebuild/rune",
+      "aliases": [
+        "https://rune.build"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-28T00:54:50.837Z",
+      "accounted_at_utc": "2026-12-28T00:54:50.837Z",
+      "verification_date_utc": "2026-12-28",
+      "content_commit_sha": null,
+      "notes": "C: Golang Weekly issue 629 (2026-12-18); native GPU-accelerated Go IDE & terminal multiplexer; GPL-3.0; 1982 star 2026-12-28"
+    },
+    {
+      "canonical_url": "https://github.com/wailsapp/wails",
+      "aliases": [
+        "https://wails.io"
+      ],
+      "status": "skipped",
+      "skip_reason": "operator_skip",
+      "first_seen_stream": "weekly_exploratory",
+      "queued_at_utc": "2026-12-28T00:54:50.837Z",
+      "accounted_at_utc": "2026-12-28T00:54:50.837Z",
+      "verification_date_utc": "2026-12-28",
+      "content_commit_sha": null,
+      "notes": "C: Golang Weekly issue 629 (2026-12-18); MIT; 37450 star 2026-12-28; Go desktop webview framework left aside under weekly yield cap"
+    },
+    {
+      "canonical_url": "https://github.com/urnetwork/android",
+      "aliases": [
+        "https://ur.io",
+        "https://f-droid.org/packages/com.bringyour.network"
+      ],
+      "status": "published",
+      "skip_reason": null,
+      "first_seen_stream": "mobile_utility",
+      "queued_at_utc": "2026-12-28T00:54:50.837Z",
+      "accounted_at_utc": "2026-12-28T00:54:50.837Z",
+      "verification_date_utc": "2026-12-28",
+      "content_commit_sha": null,
+      "notes": "Mobile: offa/android-foss VPN addition 2026-12-23; decentralized two-hop VPN client; MPL-2.0; 262 star 2026-12-28"
     }
   ],
   "notes": [
@@ -1878,6 +1999,7 @@
     "2026-12-07 weekly harvest: conversation catch-up found no new product (RPC-location question only); family 7 published Galaxy and advanced last_completed_family 7 -> next 8; exploratory Terminal Trove published sdrtop; mobile TWIF 49 published Shizako; conversation/exploratory/mobile/eight-family watermarks stay unset.",
     "2026-12-13 conversation catch-up: published VMPal and Sculta on an explicit catalog request. Not a completed transcript scan; conversation/exploratory/mobile/eight-family watermarks stay unset. Family pointer remains 7 completed / next 8.",
     "2026-12-14 weekly harvest: conversation catch-up published StemDeck; family 8 published qfdk/qimen and advanced last_completed_family 8 -> next 1; exploratory Flathub recently-added feed published DashBeam; mobile pass published nothing (below-bar finds only). conversation/exploratory/mobile/eight-family watermarks stay unset.",
-    "2026-12-21 weekly harvest: conversation catch-up published Argus (Ray-lea); family 1 published FABulous and advanced last_completed_family 1 -> next 2; exploratory Awesome Rust Weekly published Usque; mobile pass published nothing new. conversation/exploratory/mobile/eight-family watermarks stay unset."
+    "2026-12-21 weekly harvest: conversation catch-up published Argus (Ray-lea); family 1 published FABulous and advanced last_completed_family 1 -> next 2; exploratory Awesome Rust Weekly published Usque; mobile pass published nothing new. conversation/exploratory/mobile/eight-family watermarks stay unset.",
+    "2026-12-28 weekly harvest: conversation catch-up published ProxiFyre, ProxyBridge, graftcp, and OpenUEM; family 2 published Ping (Neat Software) and advanced last_completed_family 2 -> next 3; exploratory Golang Weekly issue 629 published Rune; mobile pass published URnetwork; conversation/exploratory/mobile/eight-family watermarks stay unset."
   ]
 }

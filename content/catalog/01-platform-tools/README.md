@@ -280,3 +280,14 @@ Stars as of 2026-12-21 GitHub API. Desktop process and resource monitor, not a c
 
 **Free closed-source / paid:** none recorded for this row. Do not invent prices.
 
+## 1.16 Native Go IDE & terminal multiplexer — Rune (harvest 2026-12-28)
+
+Stars as of 2026-12-28 GitHub API. Native GPU-accelerated IDE and terminal multiplexer in Go, distinct from Rust editors in [§1.4](#14-editors-terminals-vaults-flashcards-notes). Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1. Do not install it from this harvest.
+
+**Open source**
+
+| Repo / site | star (2026-12-28) | License | Notes |
+|---|---:|---|---|
+| [unstablebuild/rune](https://github.com/unstablebuild/rune) · [rune.build](https://rune.build) | 1,982 | GPL-3.0 | **Rune**: native GPU-accelerated IDE and screen/terminal multiplexer written in Go (OpenGL on Linux, Metal on macOS; no Electron; Windows is not listed among README install targets). Open-sourced under GPL-3.0 in September 2026. Provides nine workspace slots, built-in language intelligence, Git-installable extensions, and a headless Docker/remote mode connecting machines over an E2E-encrypted headscale-based peer network. Speed and ergonomics claims are the project's own, not independently benchmarked here |
+
+**Free closed-source / paid:** none recorded for the open-source IDE; contributor revenue-sharing program described on the project blog is not a user price. Do not invent prices.

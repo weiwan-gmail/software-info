@@ -941,6 +941,83 @@ Reviewed from the same newsletter, not published: solidcore (https://github.com/
 Short mobile-utility pass: [This Week in F-Droid week 51](https://f-droid.org/en/2026/12/14/twif.html) (2026-12-14) newly added apps, plus [offa/android-foss](https://github.com/offa/android-foss) additions after 2026-12-13. No new mobile-utility row from that pass. Previously skipped TWIF names (Miroir, PeakPing GPS altimeter, ViBRo Navigator, DevToys) appeared again and stay skipped. KyuubiMask (notification-content mask, 24 star) is below the star bar and is not a network utility. Usque is filed in the mobile VPN section because the exploratory find includes Android, not because the TWIF pass produced it. No mobile coverage watermark.
 
 
+
+### 2026-12-28 · conversation catch-up
+
+Accessible Researcher history since the 2026-12-21 catch-up (with 24h overlap) was checked for software Wei asked about. Two discussions yielded four missing entries added below (three per-application proxifiers from the 2026-12-22 Proxifier discussion and OpenUEM from the 2026-12-25 explicit request). This is **not** a record-by-record transcript bootstrap; the conversation catch-up watermark stays null. Official docs rechecked 2026-12-28. Frozen domain 11 not expanded. Do not install these programs from this harvest.
+
+- Name: ProxiFyre
+- Platform: Windows (requires administrator privileges; Windows Packet Filter `ndisapi` driver)
+- Site or repo: https://github.com/wiresock/proxifyre
+- Paid: free open source (AGPL-3.0; pre-signed `ndisapi` driver carries separate commercial-redistribution licensing)
+- Source: conversation catch-up (asked 2026-12-22); 1,768 star on 2026-12-28
+- Date: 2026-12-28
+- Learnable slice: per-application Windows TCP/UDP SOCKS5 proxifier that intercepts via NDISAPI without altering system routing tables, avoiding TUN route conflicts with WireGuard/ZeroTier. Product row: [09-network](/catalog/09-network/README) §9.16
+
+- Name: ProxyBridge
+- Platform: Windows, macOS, Linux (repo also lists Android and iOS)
+- Site or repo: https://github.com/InterceptSuite/ProxyBridge · https://proxybridge.interceptsuite.com/download/
+- Paid: free open source (MIT)
+- Source: conversation catch-up (asked 2026-12-22); 7,993 star on 2026-12-28
+- Date: 2026-12-28
+- Learnable slice: cross-platform per-app transparent proxy architecture comparing WinDivert (Windows), Network Extension (macOS), and eBPF (Linux). Note Windows 11 24H2+/build 26300 WinDivert driver-signing caveat and fake-site warning. Product row: [09-network](/catalog/09-network/README) §9.16
+
+- Name: graftcp
+- Platform: Linux
+- Site or repo: https://github.com/hmgle/graftcp
+- Paid: free open source (GPL-3.0)
+- Source: conversation catch-up (asked 2026-12-22); 2,646 star on 2026-12-28
+- Date: 2026-12-28
+- Learnable slice: redirects a process's TCP/UDP/DNS to SOCKS5 or HTTP using `ptrace` + `seccomp-BPF`, handling statically linked binaries (such as Go) where `LD_PRELOAD` fails. Product row: [09-network](/catalog/09-network/README) §9.16
+
+- Name: OpenUEM
+- Platform: Linux / Windows / Docker Compose server; Windows, Linux, and macOS agents (no mobile MDM)
+- Site or repo: https://openuem.eu · https://github.com/open-uem/openuem-console
+- Paid: free open source (Apache-2.0)
+- Source: conversation catch-up (explicit request 2026-12-25); 136 star on `openuem-console` on 2026-12-28 (early 0.x maturity, included by explicit user request)
+- Date: 2026-12-28
+- Learnable slice: Go + NATS JetStream + PostgreSQL + built-in mTLS PKI self-hosted UEM with WinGet/Flatpak/Homebrew deployment, SFTP file browser, and RustDesk/VNC/RDP remote-assistance integration. Early 0.x caveats: single primary maintainer, no RBAC yet, patches view-only. Product row: [09-network](/catalog/09-network/README) §9.17
+
+### 2026-12-28 · source 2 (usesthis.com / Ask HN / Lobsters)
+
+Family **2** ledger-era pass. Recent [usesthis.com](https://usesthis.com/) interviews (through December 2026) and recent [Lobsters](https://lobste.rs/t/ask) ask/show threads (including the 2026-12-09 personal infosec setup thread) were reviewed. After this pass `last_completed_family` is 2 and `next_family` is 3. The eight-family processed-through watermark stays null (interviews and threads were sampled, not exhaustively paginated). Official URLs rechecked 2026-12-28.
+
+- Name: Ping (Neat Software)
+- Platform: macOS
+- Site or repo: https://ping.neat.software/
+- Paid: closed-source freemium (free tier + paid upgrade; prices not recorded here)
+- Source: usesthis.com interview (Manuel Moreale, 2026-10-24)
+- Date: 2026-12-28
+- Learnable slice: native macOS menu-bar HTTP/ICMP/TCP uptime monitor running directly from the Mac with offline LAN monitoring, CSV import, webhooks, AppleScript, and Terminal log streaming. Product row: [09-network](/catalog/09-network/README) §9.18
+
+Reviewed, not published: Halloy (`squidowl/halloy`), Numi (`numi.app`), and Lazy Nezumi Pro (`lazynezumi.com`) from the same usesthis.com pass were already cataloged. Pass for iOS (https://github.com/mssun/passforios, MIT, 1,654 star; Lobsters 2026-12-09 infosec thread) was left aside under the weekly yield cap.
+
+### 2026-12-28 · exploratory source + mobile sweep
+
+Exploratory source (does not replace family 2): first bounded pass on [Golang Weekly](https://golangweekly.com/issues/629) issue 629 (2026-12-18). No coverage watermark.
+
+- Name: Rune
+- Platform: Linux and macOS (OpenGL / Metal; Windows not listed in README install targets)
+- Site or repo: https://github.com/unstablebuild/rune · https://rune.build
+- Paid: free open source (GPL-3.0)
+- Source: Golang Weekly issue 629, 2026-12-18; 1,982 star on 2026-12-28
+- Date: 2026-12-28
+- Learnable slice: native GPU-accelerated IDE and terminal multiplexer written in Go (no Electron) with nine workspace slots and a headless Docker/remote mode over an E2E-encrypted headscale-based peer network. Product row: [01-platform-tools](/catalog/01-platform-tools/README) §1.16
+
+Reviewed from the same newsletter, not published: Wails 3.0 (https://github.com/wailsapp/wails, MIT, 37,450 star; Go desktop webview framework, left aside under the weekly yield cap).
+
+Short mobile-utility pass: [This Week in F-Droid week 52](https://f-droid.org/en/2026/12/21/twif.html) (2026-12-21) newly added apps, plus [offa/android-foss](https://github.com/offa/android-foss) additions after 2026-12-21.
+
+- Name: URnetwork
+- Platform: Android (F-Droid `com.bringyour.network`, Kotlin + Go protocol)
+- Site or repo: https://github.com/urnetwork/android · https://ur.io
+- Paid: free open-source client (MPL-2.0) backed by an account/service with a free tier; paid tiers not recorded here
+- Source: `offa/android-foss` VPN addition (commit 741db36, 2026-12-23); 262 star on `urnetwork/android` on 2026-12-28
+- Date: 2026-12-28
+- Learnable slice: decentralized two-hop community-node encrypted VPN client with open-source Android client and Go protocol (`urnetwork/connect`). Mobile row: [mobile-utility-tools.md](/mobile-utility-tools) §2.5
+
+F-Droid week 52 newly added apps (including Armbat, Kwik EFIS Universal, OmniMorse, Photo Light Meter) were non-network or left aside for this bounded pass. No mobile coverage watermark.
+
 ---
 
 ## 9. Other classes (seeds)

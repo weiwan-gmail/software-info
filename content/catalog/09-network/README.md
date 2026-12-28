@@ -423,3 +423,38 @@ Stars as of 2026-12-21 GitHub API. Client for Cloudflare WARP over MASQUE, not a
 
 **Free closed-source / paid:** Cloudflare WARP itself is a separate service. Do not invent prices.
 
+## 9.16 Per-application proxy / proxifier tools (harvest 2026-12-28)
+
+Stars as of 2026-12-28 GitHub API. Per-application traffic redirectors to SOCKS5/HTTP proxies (Proxifier-class alternatives), distinct from full-system overlay VPNs in [§9.1](#91-overlay-networks--tunnels) and HTTP debug interceptors in [§9.4](#94-https-debug--intercepting-proxy). Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1. Do not install these programs from this harvest.
+
+**Open source**
+
+| Repo / site | star (2026-12-28) | License | Notes |
+|---|---:|---|---|
+| [wiresock/proxifyre](https://github.com/wiresock/proxifyre) | 1,768 | AGPL-3.0 | **ProxiFyre**: Windows per-application SOCKS5 proxifier (C++) built on Windows Packet Filter (`ndisapi`). Routes selected apps' TCP and UDP (including IPv6 and DNS) to SOCKS5 without changing system routing tables; offers LAN bypass, Windows service mode, and GUI. Requires administrator privileges; installer is unsigned, and the underlying pre-signed Windows Packet Filter driver carries separate commercial-redistribution licensing |
+| [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) · [proxybridge.interceptsuite.com](https://proxybridge.interceptsuite.com/download/) | 7,993 | MIT | **ProxyBridge**: cross-platform per-app transparent TCP/UDP proxy (C; GUI and CLI). Uses WinDivert on Windows, Network Extension on macOS, and eBPF on Linux (repo also lists Android and iOS targets). Windows caveat: WinDivert v2.2.2 has driver-load failure reports (issue #414) under Windows 11 24H2+/build 26300 cross-signed driver policy changes. Author warns about unofficial fake download sites |
+| [hmgle/graftcp](https://github.com/hmgle/graftcp) | 2,646 | GPL-3.0 | **graftcp**: Linux per-process TCP, UDP, and DNS redirector to SOCKS5 or HTTP proxies (C) using `ptrace` and `seccomp-BPF`. Works on statically linked binaries (such as Go programs) where `LD_PRELOAD` wrappers like `proxychains-ng` cannot hook libc socket calls |
+
+**Free closed-source / paid:** commercial Windows counterparts (such as Proxifier and NetDetour) are separate proprietary products; prices not recorded here. Do not invent prices.
+
+## 9.17 Self-hosted Unified Endpoint Management — OpenUEM (harvest 2026-12-28)
+
+Stars as of 2026-12-28 GitHub API. **Early 0.x maturity** (136 stars on `openuem-console`, single primary maintainer `doncicuto`); included on an explicit user request (2026-12-25) despite the usual star bar. Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1. Do not install it from this harvest.
+
+**Open source**
+
+| Repo / site | star (2026-12-28) | License | Notes |
+|---|---:|---|---|
+| [open-uem/openuem-console](https://github.com/open-uem/openuem-console) · [openuem.eu](https://openuem.eu) | 136 | Apache-2.0 | **OpenUEM**: self-hosted Unified Endpoint Management platform in Go (Echo + `templ` + HTMX, Ent + PostgreSQL, NATS JetStream message bus, built-in mTLS PKI). Covers hardware/software asset inventory, package deployment (WinGet on Windows, Flatpak on Linux, Homebrew on macOS; no `apt`/`dnf` yet), Profiles (WinGet configuration / Ansible), SFTP file browser, and external remote assistance via VNC, GNOME Wayland RDP, and **RustDesk** (supports custom ID/relay server and public key). Limitations verified 2026-12-25: no RBAC yet (every logged-in console user is an admin), OS patches are view-only, no mobile MDM, macOS agent `.pkg` is unsigned, no Chinese UI yet, and recent fixes remain on `main` since v0.12.0 (2026-03-07) |
+
+**Free closed-source / paid:** no closed-source enterprise SKU recorded; project lists optional sponsored-feature funding and commercial support. Do not invent prices.
+
+## 9.18 Local network uptime monitor — Ping (harvest 2026-12-28)
+
+Local macOS menu-bar endpoint monitor, not an overlay VPN in [§9.1](#91-overlay-networks--tunnels) and not a server-side observability stack in [§9.8](#98-search--observability-pipelines-rust-harvest-2026-11-16). Detail: [tools-by-platform.md](../../tools-by-platform.md) §8.1. Do not install it from this harvest.
+
+**Free closed-source / paid**
+
+| Name | Site | Form | Notes |
+|---|---|---|---|
+| Ping (Neat Software) | [ping.neat.software](https://ping.neat.software/) | Closed-source **freemium** (macOS; free tier with paid upgrade; prices not recorded here) | Native macOS menu-bar uptime monitor that connects directly from the Mac with no third-party relay server. Supports HTTP, ICMP, and TCP checks over IPv4/IPv6, offline LAN device monitoring, CSV bulk import, per-URL intervals and latency thresholds, local notifications, webhooks, AppleScript automation, and Terminal response-log streaming |
